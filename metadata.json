@@ -1,0 +1,6 @@
+{
+  "name": "Singh Car Bazar",
+  "description": "Explore quality pre-owned cars at Singh Car Bazar, Jalandhar. Established in 1993, offering a curated selection of automobiles, exchange, and financing assistance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
