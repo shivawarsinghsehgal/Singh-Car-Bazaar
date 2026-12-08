@@ -1,0 +1,62 @@
+/* ==========================================================================
+   SINGH CAR BAZAR — DESIGN TOKENS & FLUID ARCHITECTURE VARIABLES
+   Pure CSS — Zero Frameworks
+   ========================================================================== */
+
+:root {
+  /* Light Luxury Dealership Palette — Ivory, Deep Royal Navy & Heritage Crimson */
+  --scb-bg: #FFFFFF;
+  --scb-ivory: #FAF9F5;
+  --scb-surface: #F3F6FA;
+  --scb-surface-raised: #FFFFFF;
+  --scb-image-bg: #E8EEF5;
+  --scb-ink: #0C1829;
+  --scb-ink-soft: #435266;
+  --scb-ink-dim: #66758A;
+
+  --scb-navy: #0B1F3A;
+  --scb-navy-mid: #0D2545;
+  --scb-navy-deep: #071426;
+  --scb-obsidian: #0A0B0E;
+  --scb-blue: #173F6B;
+  --scb-blue-deep: #0E2B4D;
+  --scb-ice: #93B4DC;
+  --scb-ice-soft: #86A0C6;
+
+  --scb-crimson: #C62935;
+  --scb-crimson-deep: #A61D28;
+  --scb-crimson-soft: #E55B65;
+  --scb-rose: #F4A6AC;
+
+  --scb-emerald: #15803D;
+  --scb-emerald-deep: #0F5C2E;
+  --scb-amber: #B45309;
+
+  --scb-border: rgba(23, 63, 107, 0.14);
+  --scb-border-strong: rgba(23, 63, 107, 0.22);
+
+  /* Typography */
+  --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-serif: 'Playfair Display', Georgia, serif;
+  --font-marque: 'Cinzel', Georgia, serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* Fluid Architectural Spacing */
+  --scb-gutter: clamp(18px, 5vw, 76px);
+  --scb-maxw: 1680px;
+  --scb-navh: 84px;
+  --scb-sec-pad-s: clamp(36px, 3.6vw, 60px);
+  --scb-sec-pad-m: clamp(64px, 6.5vw, 108px);
+  --scb-sec-pad-l: clamp(84px, 9.5vw, 144px);
+  --scb-radius: 4px;
+  --scb-ease: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@media (max-width: 900px) {
+  :root {
+    --scb-navh: 70px;
+    --scb-sec-pad-s: 36px;
+    --scb-sec-pad-m: 56px;
+    --scb-sec-pad-l: 70px;
+  }
+}

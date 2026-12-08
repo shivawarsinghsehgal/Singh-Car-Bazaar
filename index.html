@@ -8,7 +8,10 @@
       name="description"
       content="Explore quality pre-owned cars at Singh Car Bazar, Jalandhar. Established in 1993, offering a selection of automobiles, exchange and financing assistance."
     />
-    <meta property="og:title" content="Singh Car Bazar | Trusted Pre-Owned Cars in Jalandhar Since 1993" />
+    <meta
+      property="og:title"
+      content="Singh Car Bazar | Trusted Pre-Owned Cars in Jalandhar Since 1993"
+    />
     <meta
       property="og:description"
       content="Explore quality pre-owned cars at Singh Car Bazar, Jalandhar. Established in 1993, offering a selection of automobiles, exchange and financing assistance."
@@ -16,7 +19,10 @@
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Singh Car Bazar" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Singh Car Bazar | Trusted Pre-Owned Cars in Jalandhar Since 1993" />
+    <meta
+      name="twitter:title"
+      content="Singh Car Bazar | Trusted Pre-Owned Cars in Jalandhar Since 1993"
+    />
     <meta
       name="twitter:description"
       content="Explore quality pre-owned cars at Singh Car Bazar, Jalandhar. Established in 1993, offering a selection of automobiles, exchange and financing assistance."
@@ -27,6 +33,9 @@
       href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=JetBrains+Mono:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap"
       rel="stylesheet"
     />
+    <link rel="stylesheet" href="./css/variables.css" />
+    <link rel="stylesheet" href="./css/base.css" />
+    <link rel="stylesheet" href="./css/sections.css" />
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -66,8 +75,3040 @@
       }
     </script>
   </head>
-  <body class="bg-[#FFFFFF] text-[#0C1829] antialiased selection:bg-[#173F6B] selection:text-white">
-    <div id="root"></div>
-    <script type="module" src="/src/main.tsx"></script>
+  <body>
+    <div class="scb-page">
+      <!-- Top Scroll Progress Line -->
+      <div class="scb-progress-track" aria-hidden="true">
+        <div id="scroll-progress-bar" class="scb-progress-bar"></div>
+      </div>
+
+      <!-- Right-Side Desktop Chapter Rail -->
+      <nav class="scb-chapter-rail" aria-label="Page sections">
+        <a href="#home" class="scb-chapter-link is-active" data-chapter-id="home">
+          <span class="scb-chapter-label">00 · Home</span>
+          <span class="scb-chapter-tick" aria-hidden="true"></span>
+        </a>
+        <a href="#showroom" class="scb-chapter-link" data-chapter-id="showroom">
+          <span class="scb-chapter-label">01 · Showroom</span>
+          <span class="scb-chapter-tick" aria-hidden="true"></span>
+        </a>
+        <a href="#heritage" class="scb-chapter-link" data-chapter-id="heritage">
+          <span class="scb-chapter-label">02 · Heritage</span>
+          <span class="scb-chapter-tick" aria-hidden="true"></span>
+        </a>
+        <a href="#featured" class="scb-chapter-link" data-chapter-id="featured">
+          <span class="scb-chapter-label">03 · Collection</span>
+          <span class="scb-chapter-tick" aria-hidden="true"></span>
+        </a>
+        <a href="#inventory" class="scb-chapter-link" data-chapter-id="inventory">
+          <span class="scb-chapter-label">04 · Inventory</span>
+          <span class="scb-chapter-tick" aria-hidden="true"></span>
+        </a>
+        <a href="#why-choose" class="scb-chapter-link" data-chapter-id="why-choose">
+          <span class="scb-chapter-label">05 · Experience</span>
+          <span class="scb-chapter-tick" aria-hidden="true"></span>
+        </a>
+        <a href="#services" class="scb-chapter-link" data-chapter-id="services">
+          <span class="scb-chapter-label">06 · Services</span>
+          <span class="scb-chapter-tick" aria-hidden="true"></span>
+        </a>
+        <a href="#sell-your-car" class="scb-chapter-link" data-chapter-id="sell-your-car">
+          <span class="scb-chapter-label">07 · Sell Your Car</span>
+          <span class="scb-chapter-tick" aria-hidden="true"></span>
+        </a>
+        <a href="#testimonials" class="scb-chapter-link" data-chapter-id="testimonials">
+          <span class="scb-chapter-label">08 · Happy Customers</span>
+          <span class="scb-chapter-tick" aria-hidden="true"></span>
+        </a>
+        <a href="#about" class="scb-chapter-link" data-chapter-id="about">
+          <span class="scb-chapter-label">09 · About Us</span>
+          <span class="scb-chapter-tick" aria-hidden="true"></span>
+        </a>
+        <a href="#gallery" class="scb-chapter-link" data-chapter-id="gallery">
+          <span class="scb-chapter-label">10 · Gallery</span>
+          <span class="scb-chapter-tick" aria-hidden="true"></span>
+        </a>
+        <a href="#contact" class="scb-chapter-link" data-chapter-id="contact">
+          <span class="scb-chapter-label">11 · Contact</span>
+          <span class="scb-chapter-tick" aria-hidden="true"></span>
+        </a>
+      </nav>
+
+      <!-- Architectural Light Curtain Transition Veil -->
+      <div id="section-curtain" class="scb-curtain" aria-hidden="true">
+        <div class="scb-curtain__stripe"></div>
+        <div class="scb-curtain__content">
+          <span id="section-curtain-meta" class="scb-curtain__meta">00 · Singh Car Bazar</span>
+          <span id="section-curtain-title" class="scb-curtain__title">Home</span>
+        </div>
+      </div>
+
+      <!-- ===================================================================
+           STICKY NAVBAR & MOBILE DRAWER
+           =================================================================== -->
+      <header id="site-header" class="scb-header">
+        <div class="scb-header__hairline" aria-hidden="true"></div>
+
+        <div class="scb-container scb-header__inner">
+          <a href="#home" id="brand-home-link" class="scb-brand">
+            <span class="scb-brand__logo-wrap">
+              <img
+                src="./assets/images/logo.jpg"
+                alt="Singh Car Bazar — Established 1993 emblem"
+                class="scb-brand__logo"
+              />
+            </span>
+            <span>
+              <span class="scb-brand__name">Singh Car <span>Bazar</span></span>
+              <span class="scb-brand__sub">Jalandhar · Est. 1993</span>
+            </span>
+          </a>
+
+          <nav class="scb-nav-desktop" aria-label="Primary navigation">
+            <a href="#home" class="scb-nav-link">Home</a>
+            <a href="#featured" class="scb-nav-link">Collection</a>
+            <a href="#inventory" class="scb-nav-link">Inventory</a>
+            <a href="#testimonials" class="scb-nav-link">Happy Customers</a>
+            <a href="#services" class="scb-nav-link">Services</a>
+            <a href="#sell-your-car" class="scb-nav-link">Sell Car</a>
+            <a href="#about" class="scb-nav-link">About</a>
+            <a href="#contact" class="scb-nav-link">Contact</a>
+          </nav>
+
+          <div class="scb-header__actions">
+            <a
+              href="tel:+918303100001"
+              class="scb-btn scb-btn-outline scb-header__call"
+              aria-label="Call Singh Car Bazar on +91 8303100001"
+            >
+              <svg
+                width="14"
+                height="14"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path
+                  d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"
+                />
+              </svg>
+              <span class="tabular-nums">+91 8303100001</span>
+            </a>
+
+            <a href="#contact" class="scb-btn scb-btn-crimson scb-header__enquire">
+              <span>Enquire Now</span>
+            </a>
+
+            <button
+              type="button"
+              id="mobile-menu-toggle"
+              class="scb-menu-toggle"
+              aria-label="Open navigation menu"
+              aria-expanded="false"
+              aria-controls="mobile-nav-drawer"
+            >
+              <svg
+                class="icon-menu"
+                width="20"
+                height="20"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <line x1="4" x2="20" y1="12" y2="12" />
+                <line x1="4" x2="20" y1="6" y2="6" />
+                <line x1="4" x2="20" y1="18" y2="18" />
+              </svg>
+              <svg
+                class="icon-close"
+                width="20"
+                height="20"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M18 6 6 18" />
+                <path d="m6 6 12 12" />
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <!-- Mobile Navigation Drawer -->
+        <div id="mobile-nav-drawer" class="scb-mobile-drawer">
+          <div class="scb-container scb-mobile-drawer__inner">
+            <nav class="scb-mobile-nav" aria-label="Mobile navigation">
+              <a href="#home">
+                <span>Home</span>
+                <span class="scb-mobile-nav__idx">01</span>
+              </a>
+              <a href="#featured">
+                <span>Collection</span>
+                <span class="scb-mobile-nav__idx">02</span>
+              </a>
+              <a href="#inventory">
+                <span>Inventory</span>
+                <span class="scb-mobile-nav__idx">03</span>
+              </a>
+              <a href="#testimonials">
+                <span>Happy Customers</span>
+                <span class="scb-mobile-nav__idx">04</span>
+              </a>
+              <a href="#services">
+                <span>Services</span>
+                <span class="scb-mobile-nav__idx">05</span>
+              </a>
+              <a href="#sell-your-car">
+                <span>Sell Car</span>
+                <span class="scb-mobile-nav__idx">06</span>
+              </a>
+              <a href="#about">
+                <span>About</span>
+                <span class="scb-mobile-nav__idx">07</span>
+              </a>
+              <a href="#contact">
+                <span>Contact</span>
+                <span class="scb-mobile-nav__idx">08</span>
+              </a>
+            </nav>
+
+            <div class="scb-mobile-drawer__footer">
+              <div class="scb-mobile-drawer__btns">
+                <a href="tel:+918303100001" class="scb-btn scb-btn-royal">
+                  <svg
+                    width="16"
+                    height="16"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path
+                      d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"
+                    />
+                  </svg>
+                  <span class="tabular-nums">Call +91 8303100001</span>
+                </a>
+                <a
+                  href="https://wa.me/918303100001?text=Hello%20Singh%20Car%20Bazar%2C%20I%20would%20like%20to%20enquire%20about%20your%20pre-owned%20cars%20in%20Jalandhar."
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="scb-btn scb-btn-emerald"
+                >
+                  <svg
+                    width="16"
+                    height="16"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" />
+                  </svg>
+                  <span>WhatsApp</span>
+                </a>
+              </div>
+              <p class="scb-mobile-drawer__addr">
+                10, Grand Trunk Road, Near Desh Bhagat Hall, BMC Chowk, Civil Line, Jalandhar,
+                Punjab 144001, India · Monday – Sunday (9:30 AM – 8:00 PM)
+              </p>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <main class="scb-main">
+        <!-- =================================================================
+             00 · HERO SECTION — DUAL-TONE IVORY & DEEP ROYAL BLUE SPLIT
+             ================================================================= -->
+        <section id="home" class="scb-hero">
+          <div class="scb-hero__stage">
+            <!-- Right-Side Deep Royal Blue Panel -->
+            <div class="scb-hero__blue-panel" aria-hidden="true">
+              <div class="scb-hero__blue-glow"></div>
+              <div class="scb-hero__seam"></div>
+            </div>
+
+            <!-- Subtle Warm Ivory Halo -->
+            <div class="scb-hero__ivory-halo" aria-hidden="true"></div>
+
+            <!-- Left Vertical "Discover Models" Tab -->
+            <a
+              href="#featured"
+              class="scb-hero__side-tab"
+              aria-label="Discover Models — jump to featured automobiles"
+            >
+              <span class="scb-hero__side-tab-bar" aria-hidden="true"></span>
+              <span class="scb-hero__side-tab-text">Discover Models</span>
+            </a>
+
+            <!-- Hero Inner Container -->
+            <div class="scb-hero__container">
+              <!-- Top Brand Name + Crest Row -->
+              <div class="scb-hero__top">
+                <div class="scb-hero__title-block">
+                  <div class="scb-hero__eyebrow">
+                    <span class="scb-hero__eyebrow-bar" aria-hidden="true"></span>
+                    <span class="scb-hero__eyebrow-text">Jalandhar · Since 1993</span>
+                  </div>
+                  <h1 class="scb-hero__h1">Singh Car <span>Bazaar</span></h1>
+                  <p class="scb-hero__subtitle">Pre-Owned Luxury &amp; Trusted Automobiles</p>
+                </div>
+
+                <div class="scb-hero__crest-group">
+                  <div class="scb-hero__crest-col">
+                    <div class="scb-hero__crest-frame">
+                      <div class="scb-hero__crest-inner">
+                        <img
+                          src="./assets/images/logo.jpg"
+                          alt="Singh Car Bazar — Established 1993 Official Emblem"
+                          class="scb-hero__crest-img"
+                        />
+                      </div>
+                    </div>
+                    <span class="scb-hero__crest-caption">Est. 1993</span>
+                  </div>
+
+                  <a
+                    href="#showroom"
+                    class="scb-btn scb-btn-outline-light scb-btn-pill scb-btn-icon-br scb-hero__showroom-pill"
+                  >
+                    <span>Our Showroom</span>
+                    <svg
+                      class="scb-arrow"
+                      width="14"
+                      height="14"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                    >
+                      <path d="m7 7 10 10" />
+                      <path d="M17 7v10H7" />
+                    </svg>
+                  </a>
+                </div>
+              </div>
+
+              <!-- Center Stage: Monumental EXCELLENCE + Glossy Black Range Rover -->
+              <div class="scb-hero__center">
+                <div class="scb-hero__watermark-wrap" aria-hidden="true">
+                  <span class="scb-hero__watermark">EXCELLENCE</span>
+                </div>
+
+                <div class="scb-hero__car-outer">
+                  <div id="hero-car-parallax" class="scb-hero__car-parallax">
+                    <img
+                      src="./assets/images/hero-range-rover.png"
+                      alt="Glossy Black Range Rover Luxury SUV — Singh Car Bazaar, Jalandhar"
+                      class="scb-hero__car-img"
+                    />
+                    <div id="hero-car-shadow" class="scb-hero__shadow-stack" aria-hidden="true">
+                      <div class="scb-hero__shadow-core"></div>
+                      <div class="scb-hero__shadow-ambient"></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Bottom Interactive Action Bar -->
+              <div class="scb-hero__bottom">
+                <div class="scb-hero__btn-group scb-hero__btn-group--left">
+                  <a
+                    href="#contact"
+                    class="scb-btn scb-btn-outline scb-btn-pill scb-btn-icon-tr scb-hero__contact-pill"
+                  >
+                    <span>Contact</span>
+                    <svg
+                      class="scb-arrow"
+                      width="14"
+                      height="14"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                    >
+                      <path d="M7 7h10v10" />
+                      <path d="M7 17 17 7" />
+                    </svg>
+                  </a>
+
+                  <a
+                    href="#featured"
+                    class="scb-btn scb-btn-crimson scb-btn-pill scb-btn-icon-br scb-hero__action-pill"
+                  >
+                    <span>Explore Collection</span>
+                    <svg
+                      class="scb-arrow"
+                      width="14"
+                      height="14"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                    >
+                      <path d="m7 7 10 10" />
+                      <path d="M17 7v10H7" />
+                    </svg>
+                  </a>
+
+                  <a
+                    href="#testimonials"
+                    class="scb-btn scb-btn-navy scb-btn-pill scb-hero__action-pill"
+                  >
+                    <svg
+                      width="14"
+                      height="14"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                    >
+                      <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" />
+                      <circle cx="9" cy="7" r="4" />
+                      <path d="M22 21v-2a4 4 0 0 0-3-3.87" />
+                      <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+                    </svg>
+                    <span>Happy Customers</span>
+                  </a>
+                </div>
+
+                <div class="scb-hero__btn-group">
+                  <a
+                    href="https://wa.me/918303100001?text=Hello%20Singh%20Car%20Bazar%2C%20I%20would%20like%20to%20enquire%20about%20your%20pre-owned%20automobile%20collection%20in%20Jalandhar."
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="scb-btn scb-btn-emerald scb-btn-pill scb-hero__action-pill"
+                  >
+                    <svg
+                      width="14"
+                      height="14"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                    >
+                      <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" />
+                    </svg>
+                    <span>WhatsApp</span>
+                  </a>
+
+                  <a
+                    href="tel:+918303100001"
+                    class="scb-btn scb-btn-outline-light scb-btn-pill scb-hero__phone-pill"
+                  >
+                    <svg
+                      width="14"
+                      height="14"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                    >
+                      <path
+                        d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"
+                      />
+                    </svg>
+                    <span class="tabular-nums">+91 8303100001</span>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Marques Dealt In Ticker -->
+          <div class="scb-ticker">
+            <div class="scb-container scb-ticker__inner">
+              <span class="scb-ticker__label">
+                <span class="scb-ticker__dot" aria-hidden="true"></span>
+                <span>Marques Dealt In</span>
+              </span>
+              <div class="scb-marquee-wrap">
+                <div class="scb-marquee-track">
+                  <span class="scb-ticker__item"><span>Toyota</span><span class="scb-ticker__slash" aria-hidden="true">/</span></span>
+                  <span class="scb-ticker__item"><span>Hyundai</span><span class="scb-ticker__slash" aria-hidden="true">/</span></span>
+                  <span class="scb-ticker__item"><span>Kia</span><span class="scb-ticker__slash" aria-hidden="true">/</span></span>
+                  <span class="scb-ticker__item"><span>Mahindra</span><span class="scb-ticker__slash" aria-hidden="true">/</span></span>
+                  <span class="scb-ticker__item"><span>Honda</span><span class="scb-ticker__slash" aria-hidden="true">/</span></span>
+                  <span class="scb-ticker__item"><span>Mercedes-Benz</span><span class="scb-ticker__slash" aria-hidden="true">/</span></span>
+                  <span class="scb-ticker__item"><span>Porsche</span><span class="scb-ticker__slash" aria-hidden="true">/</span></span>
+                  <span class="scb-ticker__item"><span>Škoda</span><span class="scb-ticker__slash" aria-hidden="true">/</span></span>
+                  <span class="scb-ticker__item"><span>Maruti Suzuki</span><span class="scb-ticker__slash" aria-hidden="true">/</span></span>
+                  <!-- Duplicate set for seamless infinite marquee loop -->
+                  <span class="scb-ticker__item" aria-hidden="true"><span>Toyota</span><span class="scb-ticker__slash">/</span></span>
+                  <span class="scb-ticker__item" aria-hidden="true"><span>Hyundai</span><span class="scb-ticker__slash">/</span></span>
+                  <span class="scb-ticker__item" aria-hidden="true"><span>Kia</span><span class="scb-ticker__slash">/</span></span>
+                  <span class="scb-ticker__item" aria-hidden="true"><span>Mahindra</span><span class="scb-ticker__slash">/</span></span>
+                  <span class="scb-ticker__item" aria-hidden="true"><span>Honda</span><span class="scb-ticker__slash">/</span></span>
+                  <span class="scb-ticker__item" aria-hidden="true"><span>Mercedes-Benz</span><span class="scb-ticker__slash">/</span></span>
+                  <span class="scb-ticker__item" aria-hidden="true"><span>Porsche</span><span class="scb-ticker__slash">/</span></span>
+                  <span class="scb-ticker__item" aria-hidden="true"><span>Škoda</span><span class="scb-ticker__slash">/</span></span>
+                  <span class="scb-ticker__item" aria-hidden="true"><span>Maruti Suzuki</span><span class="scb-ticker__slash">/</span></span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- =================================================================
+             01 · STANDALONE SHOWROOM STATEMENT SECTION (#showroom)
+             ================================================================= -->
+        <div class="scb-band-navy">
+          <div class="scb-section-transition">
+            <section id="showroom" class="scb-showroom">
+              <div class="scb-showroom__topbar" aria-hidden="true"></div>
+              <div class="scb-showroom__glow-tr" aria-hidden="true"></div>
+              <div class="scb-showroom__glow-bl" aria-hidden="true"></div>
+
+              <div class="scb-container scb-showroom__inner">
+                <div class="scb-showroom__chapter scb-reveal">
+                  <div class="scb-showroom__chapter-left">
+                    <span class="scb-hero__eyebrow-bar" aria-hidden="true"></span>
+                    <span>2nd Hand Car Dealership · Jalandhar</span>
+                  </div>
+                  <span class="scb-showroom__chapter-right">01 / Showroom</span>
+                </div>
+
+                <div class="scb-showroom__grid">
+                  <div class="scb-showroom__left">
+                    <div class="scb-showroom__quote-wrap">
+                      <div class="scb-showroom__accent-bar" aria-hidden="true"></div>
+                      <div class="scb-reveal">
+                        <p class="scb-showroom__kicker">Singh Car Bazaar Legacy</p>
+                        <h2 class="scb-showroom__heading text-balance">
+                          Driven by trust, <em>defined by excellence,</em> established in 1993.
+                        </h2>
+                      </div>
+                    </div>
+
+                    <p class="scb-showroom__copy scb-reveal scb-delay-1">
+                      For over three decades on Grand Trunk Road, Jalandhar, Singh Car Bazar has
+                      paired handpicked pre-owned luxury and everyday automobiles with honest
+                      guidance, transparent documentation, and relationships that last for
+                      generations.
+                    </p>
+
+                    <div class="scb-showroom__ctas scb-reveal scb-delay-2">
+                      <a href="#featured" class="scb-btn scb-btn-crimson scb-btn-icon-br">
+                        <span>Explore Collection</span>
+                        <svg
+                          class="scb-arrow"
+                          width="16"
+                          height="16"
+                          viewBox="0 0 24 24"
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-width="2"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                          aria-hidden="true"
+                        >
+                          <path d="m7 7 10 10" />
+                          <path d="M17 7v10H7" />
+                        </svg>
+                      </a>
+
+                      <a
+                        href="https://wa.me/918303100001?text=Hello%20Singh%20Car%20Bazar%2C%20I%20would%20like%20to%20enquire%20about%20your%20pre-owned%20automobile%20collection%20in%20Jalandhar."
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="scb-btn scb-btn-emerald"
+                      >
+                        <svg
+                          width="16"
+                          height="16"
+                          viewBox="0 0 24 24"
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-width="2"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                          aria-hidden="true"
+                        >
+                          <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" />
+                        </svg>
+                        <span>WhatsApp Desk</span>
+                      </a>
+
+                      <a href="tel:+918303100001" class="scb-btn scb-btn-outline-light">
+                        <svg
+                          width="14"
+                          height="14"
+                          viewBox="0 0 24 24"
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-width="2"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                          aria-hidden="true"
+                        >
+                          <path
+                            d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"
+                          />
+                        </svg>
+                        <span>Call Showroom</span>
+                      </a>
+                    </div>
+                  </div>
+
+                  <div class="scb-showroom__right">
+                    <div class="scb-showroom__metrics">
+                      <div class="scb-metric-card scb-reveal">
+                        <span class="scb-metric-card__figure tabular-nums">33+</span>
+                        <span class="scb-metric-card__label">Years Legacy</span>
+                        <p class="scb-metric-card__detail">
+                          Serving Jalandhar and Punjab with continuity since 1993.
+                        </p>
+                      </div>
+
+                      <div class="scb-metric-card scb-reveal scb-delay-1">
+                        <span class="scb-metric-card__figure tabular-nums">1993</span>
+                        <span class="scb-metric-card__label">Established</span>
+                        <p class="scb-metric-card__detail">
+                          Trusted 2nd hand car dealership serving drivers across generations.
+                        </p>
+                      </div>
+
+                      <div class="scb-metric-card scb-reveal scb-delay-2">
+                        <span class="scb-metric-card__figure tabular-nums">7 Days</span>
+                        <span class="scb-metric-card__label">Open Daily</span>
+                        <p class="scb-metric-card__detail">
+                          Visit our showroom Monday through Sunday, 9:30 AM – 8:00 PM.
+                        </p>
+                      </div>
+
+                      <div class="scb-metric-card scb-reveal scb-delay-3">
+                        <span class="scb-metric-card__figure">GT Road</span>
+                        <span class="scb-metric-card__label">Jalandhar</span>
+                        <p class="scb-metric-card__detail">
+                          Near Desh Bhagat Hall, BMC Chowk, Civil Line, Jalandhar.
+                        </p>
+                      </div>
+                    </div>
+
+                    <div class="scb-showroom__footer-bar scb-reveal scb-delay-4">
+                      <span class="scb-showroom__addr">
+                        10, Grand Trunk Road · Civil Line, Jalandhar
+                      </span>
+                      <a
+                        href="https://maps.app.goo.gl/awfLmUhx4Dn5RKWb6"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="scb-btn scb-btn-outline-light scb-btn-icon-tr scb-showroom__maps-btn"
+                      >
+                        <svg
+                          width="14"
+                          height="14"
+                          viewBox="0 0 24 24"
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-width="2"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                          aria-hidden="true"
+                        >
+                          <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
+                          <circle cx="12" cy="10" r="3" />
+                        </svg>
+                        <span>Open in Google Maps</span>
+                        <svg
+                          class="scb-arrow"
+                          width="14"
+                          height="14"
+                          viewBox="0 0 24 24"
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-width="2"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                          aria-hidden="true"
+                        >
+                          <path d="M7 7h10v10" />
+                          <path d="M7 17 17 7" />
+                        </svg>
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </section>
+          </div>
+        </div>
+
+        <!-- =================================================================
+             02 · HERITAGE & EXPERIENCE (#heritage)
+             ================================================================= -->
+        <div class="scb-band-surface">
+          <div class="scb-section-transition">
+            <section id="heritage">
+              <div class="scb-divider scb-divider--surface">
+                <div class="scb-container scb-divider__inner">
+                  <div class="scb-divider__row">
+                    <div class="scb-divider__clip">
+                      <span class="scb-divider__num tabular-nums">01</span>
+                    </div>
+                    <div class="scb-divider__line" aria-hidden="true">
+                      <span class="scb-divider__line-accent"></span>
+                    </div>
+                    <div class="scb-divider__clip">
+                      <span class="scb-divider__label">Heritage &amp; Experience</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="scb-container scb-sec-body">
+                <div class="scb-heritage__top">
+                  <div>
+                    <h2 class="scb-h2 text-balance scb-max-w-4xl scb-mb-32">
+                      Three Decades of Trust. <em>A Legacy Built on Relationships.</em>
+                    </h2>
+
+                    <p id="heritage-manifesto" class="scb-heritage__manifesto">
+                      <span class="scb-heritage__word">Since</span><span class="scb-heritage__word">1993,</span><span class="scb-heritage__word">Singh</span><span class="scb-heritage__word">Car</span><span class="scb-heritage__word">Bazar</span><span class="scb-heritage__word">has</span><span class="scb-heritage__word">grown</span><span class="scb-heritage__word">from</span><span class="scb-heritage__word">humble</span><span class="scb-heritage__word">beginnings</span><span class="scb-heritage__word">into</span><span class="scb-heritage__word">an</span><span class="scb-heritage__word">established</span><span class="scb-heritage__word">2nd</span><span class="scb-heritage__word">hand</span><span class="scb-heritage__word">car</span><span class="scb-heritage__word">dealership.</span><span class="scb-heritage__word">Built</span><span class="scb-heritage__word">through</span><span class="scb-heritage__word">experience,</span><span class="scb-heritage__word">dedication</span><span class="scb-heritage__word">and</span><span class="scb-heritage__word">the</span><span class="scb-heritage__word">support</span><span class="scb-heritage__word">of</span><span class="scb-heritage__word">family,</span><span class="scb-heritage__word">our</span><span class="scb-heritage__word">journey</span><span class="scb-heritage__word">continues</span><span class="scb-heritage__word">with</span><span class="scb-heritage__word">a</span><span class="scb-heritage__word">commitment</span><span class="scb-heritage__word">to</span><span class="scb-heritage__word">quality</span><span class="scb-heritage__word">vehicles</span><span class="scb-heritage__word">and</span><span class="scb-heritage__word">lasting</span><span class="scb-heritage__word">customer</span><span class="scb-heritage__word">relationships.</span>
+                    </p>
+                  </div>
+
+                  <div class="scb-heritage__stamp">
+                    <span class="scb-heritage__stamp-line-top" aria-hidden="true"></span>
+                    <span class="scb-heritage__stamp-text">Singh Car Bazar · 1993</span>
+                    <span class="scb-heritage__stamp-line-bot" aria-hidden="true"></span>
+                  </div>
+                </div>
+
+                <div class="scb-milestones">
+                  <div class="scb-milestone-card scb-reveal">
+                    <div class="scb-milestone-card__fig tabular-nums">33+</div>
+                    <div class="scb-milestone-card__label">Years of Experience</div>
+                    <p class="scb-milestone-card__detail">
+                      Serving generations of drivers across Jalandhar and Punjab.
+                    </p>
+                  </div>
+
+                  <div class="scb-milestone-card scb-reveal scb-delay-1">
+                    <div class="scb-milestone-card__fig tabular-nums">1993</div>
+                    <div class="scb-milestone-card__label">Established</div>
+                    <p class="scb-milestone-card__detail">
+                      Over three decades of continuity as a trusted 2nd hand car dealership.
+                    </p>
+                  </div>
+
+                  <div class="scb-milestone-card scb-reveal scb-delay-2">
+                    <div class="scb-milestone-card__fig">Jalandhar</div>
+                    <div class="scb-milestone-card__label">Our Home</div>
+                    <p class="scb-milestone-card__detail">
+                      Grand Trunk Road, Near Desh Bhagat Hall, BMC Chowk, Civil Line.
+                    </p>
+                  </div>
+                </div>
+
+                <div class="scb-heritage__ctas">
+                  <a href="#featured" class="scb-btn scb-btn-royal">
+                    <span>Explore Featured Cars</span>
+                  </a>
+                  <a href="#testimonials" class="scb-btn scb-btn-crimson">
+                    <span>See Happy Customers</span>
+                  </a>
+                  <a href="#sell-your-car" class="scb-btn scb-btn-amber">
+                    <span>Sell or Exchange Your Car</span>
+                  </a>
+                </div>
+              </div>
+            </section>
+          </div>
+        </div>
+
+        <!-- =================================================================
+             03 · FEATURED AUTOMOBILES (#featured)
+             ================================================================= -->
+        <div class="scb-band-white">
+          <div class="scb-section-transition">
+            <section id="featured">
+              <div class="scb-divider">
+                <div class="scb-container scb-divider__inner">
+                  <div class="scb-divider__row">
+                    <div class="scb-divider__clip">
+                      <span class="scb-divider__num tabular-nums">02</span>
+                    </div>
+                    <div class="scb-divider__line" aria-hidden="true">
+                      <span class="scb-divider__line-accent"></span>
+                    </div>
+                    <div class="scb-divider__clip">
+                      <span class="scb-divider__label">Featured Automobiles</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="scb-container scb-sec-body">
+                <div class="scb-sec-header-row">
+                  <div class="scb-max-w-2xl">
+                    <h2 class="scb-h2 text-balance scb-mb-16">
+                      Explore Our <em>Collection</em>
+                    </h2>
+                    <p class="scb-lead">
+                      A thoughtfully presented selection of pre-owned automobiles across leading
+                      brands and categories.
+                    </p>
+                  </div>
+
+                  <p class="scb-featured__note">
+                    Signature models showcasing the calibre of vehicles we deal in. Enquire directly
+                    for confirmed showroom stock.
+                  </p>
+                </div>
+
+                <div class="scb-featured-grid">
+                  <!-- Card 1: Toyota Fortuner -->
+                  <article class="scb-featured-card scb-hover-group scb-reveal">
+                    <div class="scb-card-media">
+                      <img
+                        src="./assets/images/featured-fortuner.jpg"
+                        alt="Studio photograph of a pearl white Toyota Fortuner SUV"
+                        loading="lazy"
+                        class="scb-img-zoom"
+                      />
+                    </div>
+                    <div class="scb-featured-card__body">
+                      <div>
+                        <div class="scb-card-meta-row">
+                          <span class="scb-text-crimson">Toyota</span>
+                          <span class="scb-text-blue">Featured</span>
+                        </div>
+                        <h3 class="scb-featured-card__title">Fortuner</h3>
+                        <p class="scb-featured-card__cat">Full-Size SUV</p>
+                        <p class="scb-featured-card__desc">
+                          Commanding road presence, enduring mechanical composure, and spacious
+                          highway refinement valued by families across Punjab.
+                        </p>
+                      </div>
+                      <div class="scb-featured-card__actions">
+                        <a
+                          href="https://wa.me/918303100001?text=Hello%20Singh%20Car%20Bazar%2C%20I%20am%20interested%20in%20enquiring%20about%20the%20Toyota%20Fortuner%20listed%20on%20your%20website.%20Please%20share%20more%20details%20and%20current%20availability."
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          class="scb-btn scb-btn-royal scb-btn-icon-tr"
+                        >
+                          <span>Enquire on WhatsApp</span>
+                          <svg class="scb-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10" /><path d="M7 17 17 7" /></svg>
+                        </a>
+                        <a href="#inventory" class="scb-btn scb-btn-outline-crimson scb-btn-icon-br">
+                          <span>Check Showroom Stock</span>
+                          <svg class="scb-arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m7 7 10 10" /><path d="M17 7v10H7" /></svg>
+                        </a>
+                      </div>
+                    </div>
+                  </article>
+
+                  <!-- Card 2: Mahindra Thar -->
+                  <article class="scb-featured-card scb-hover-group scb-reveal scb-delay-1">
+                    <div class="scb-card-media">
+                      <img
+                        src="./assets/images/featured-thar.jpg"
+                        alt="Studio photograph of a deep obsidian black Mahindra Thar SUV"
+                        loading="lazy"
+                        class="scb-img-zoom"
+                      />
+                    </div>
+                    <div class="scb-featured-card__body">
+                      <div>
+                        <div class="scb-card-meta-row">
+                          <span class="scb-text-crimson">Mahindra</span>
+                          <span class="scb-text-blue">Featured</span>
+                        </div>
+                        <h3 class="scb-featured-card__title">Thar</h3>
+                        <p class="scb-featured-card__cat">Lifestyle 4x4 SUV</p>
+                        <p class="scb-featured-card__desc">
+                          Distinctive silhouette and unmistakable character blending modern cabin
+                          comfort with rugged all-terrain capability.
+                        </p>
+                      </div>
+                      <div class="scb-featured-card__actions">
+                        <a
+                          href="https://wa.me/918303100001?text=Hello%20Singh%20Car%20Bazar%2C%20I%20am%20interested%20in%20enquiring%20about%20the%20Mahindra%20Thar%20listed%20on%20your%20website.%20Please%20share%20more%20details%20and%20current%20availability."
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          class="scb-btn scb-btn-royal scb-btn-icon-tr"
+                        >
+                          <span>Enquire on WhatsApp</span>
+                          <svg class="scb-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10" /><path d="M7 17 17 7" /></svg>
+                        </a>
+                        <a href="#inventory" class="scb-btn scb-btn-outline-crimson scb-btn-icon-br">
+                          <span>Check Showroom Stock</span>
+                          <svg class="scb-arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m7 7 10 10" /><path d="M17 7v10H7" /></svg>
+                        </a>
+                      </div>
+                    </div>
+                  </article>
+
+                  <!-- Card 3: Mahindra Scorpio-N -->
+                  <article class="scb-featured-card scb-hover-group scb-reveal scb-delay-2">
+                    <div class="scb-card-media">
+                      <img
+                        src="./assets/images/featured-scorpion.jpg"
+                        alt="Studio photograph of a midnight blue Mahindra Scorpio-N SUV"
+                        loading="lazy"
+                        class="scb-img-zoom"
+                      />
+                    </div>
+                    <div class="scb-featured-card__body">
+                      <div>
+                        <div class="scb-card-meta-row">
+                          <span class="scb-text-crimson">Mahindra</span>
+                          <span class="scb-text-blue">Featured</span>
+                        </div>
+                        <h3 class="scb-featured-card__title">Scorpio-N</h3>
+                        <p class="scb-featured-card__cat">Executive SUV</p>
+                        <p class="scb-featured-card__desc">
+                          Assertive proportions paired with composed long-distance comfort and
+                          strong presence for urban and highway journeys.
+                        </p>
+                      </div>
+                      <div class="scb-featured-card__actions">
+                        <a
+                          href="https://wa.me/918303100001?text=Hello%20Singh%20Car%20Bazar%2C%20I%20am%20interested%20in%20enquiring%20about%20the%20Mahindra%20Scorpio-N%20listed%20on%20your%20website.%20Please%20share%20more%20details%20and%20current%20availability."
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          class="scb-btn scb-btn-royal scb-btn-icon-tr"
+                        >
+                          <span>Enquire on WhatsApp</span>
+                          <svg class="scb-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10" /><path d="M7 17 17 7" /></svg>
+                        </a>
+                        <a href="#inventory" class="scb-btn scb-btn-outline-crimson scb-btn-icon-br">
+                          <span>Check Showroom Stock</span>
+                          <svg class="scb-arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m7 7 10 10" /><path d="M17 7v10H7" /></svg>
+                        </a>
+                      </div>
+                    </div>
+                  </article>
+
+                  <!-- Card 4: Hyundai Creta -->
+                  <article class="scb-featured-card scb-hover-group scb-reveal scb-delay-3">
+                    <div class="scb-card-media">
+                      <img
+                        src="./assets/images/featured-creta.jpg"
+                        alt="Studio photograph of a metallic titanium silver Hyundai Creta SUV"
+                        loading="lazy"
+                        class="scb-img-zoom"
+                      />
+                    </div>
+                    <div class="scb-featured-card__body">
+                      <div>
+                        <div class="scb-card-meta-row">
+                          <span class="scb-text-crimson">Hyundai</span>
+                          <span class="scb-text-blue">Featured</span>
+                        </div>
+                        <h3 class="scb-featured-card__title">Creta</h3>
+                        <p class="scb-featured-card__cat">Contemporary Urban SUV</p>
+                        <p class="scb-featured-card__desc">
+                          Poised everyday versatility offering refined driving manners, balanced
+                          ergonomics, and modern executive appeal.
+                        </p>
+                      </div>
+                      <div class="scb-featured-card__actions">
+                        <a
+                          href="https://wa.me/918303100001?text=Hello%20Singh%20Car%20Bazar%2C%20I%20am%20interested%20in%20enquiring%20about%20the%20Hyundai%20Creta%20listed%20on%20your%20website.%20Please%20share%20more%20details%20and%20current%20availability."
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          class="scb-btn scb-btn-royal scb-btn-icon-tr"
+                        >
+                          <span>Enquire on WhatsApp</span>
+                          <svg class="scb-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10" /><path d="M7 17 17 7" /></svg>
+                        </a>
+                        <a href="#inventory" class="scb-btn scb-btn-outline-crimson scb-btn-icon-br">
+                          <span>Check Showroom Stock</span>
+                          <svg class="scb-arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m7 7 10 10" /><path d="M17 7v10H7" /></svg>
+                        </a>
+                      </div>
+                    </div>
+                  </article>
+                </div>
+
+                <div class="scb-featured__footer">
+                  <p class="scb-lead">
+                    Looking for a specific marque or body style? Browse our filterable inventory
+                    view below or connect with our showroom.
+                  </p>
+                  <div class="scb-featured__footer-btns">
+                    <a href="#inventory" class="scb-btn scb-btn-crimson scb-btn-icon-br">
+                      <span>View All Vehicles</span>
+                      <svg class="scb-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m7 7 10 10" /><path d="M17 7v10H7" /></svg>
+                    </a>
+                    <a href="#contact" class="scb-btn scb-btn-navy scb-btn-icon-tr">
+                      <span>Book a Viewing</span>
+                      <svg class="scb-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10" /><path d="M7 17 17 7" /></svg>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </section>
+          </div>
+        </div>
+
+        <!-- =================================================================
+             04 · INTERACTIVE VEHICLE INVENTORY (#inventory)
+             ================================================================= -->
+        <div class="scb-band-surface">
+          <div class="scb-section-transition">
+            <section id="inventory">
+              <div class="scb-divider scb-divider--surface">
+                <div class="scb-container scb-divider__inner">
+                  <div class="scb-divider__row">
+                    <div class="scb-divider__clip">
+                      <span class="scb-divider__num tabular-nums">03</span>
+                    </div>
+                    <div class="scb-divider__line" aria-hidden="true">
+                      <span class="scb-divider__line-accent"></span>
+                    </div>
+                    <div class="scb-divider__clip">
+                      <span class="scb-divider__label">Vehicle Inventory</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="scb-container scb-sec-body">
+                <div class="scb-sec-header-row">
+                  <div class="scb-max-w-2xl">
+                    <h2 class="scb-h2 text-balance scb-mb-16">
+                      Curated <em>Showroom Catalog</em>
+                    </h2>
+                    <p class="scb-lead">
+                      Search by manufacturer, filter by price or fuel type, and inspect full
+                      vehicle specifications. Click any listing to view its complete dossier.
+                    </p>
+                  </div>
+
+                  <div class="scb-sec-header-btns">
+                    <a
+                      href="https://wa.me/918303100001?text=Hello%20Singh%20Car%20Bazar%2C%20please%20share%20today%27s%20live%20available%20car%20inventory%20at%20your%20Jalandhar%20showroom."
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="scb-btn scb-btn-emerald scb-btn-icon-tr"
+                    >
+                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" /></svg>
+                      <span>Ask Live Stock on WhatsApp</span>
+                      <svg class="scb-arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10" /><path d="M7 17 17 7" /></svg>
+                    </a>
+                    <a href="#sell-your-car" class="scb-btn scb-btn-amber">
+                      <span>Exchange Your Car</span>
+                    </a>
+                  </div>
+                </div>
+
+                <!-- Showroom Notice Banner -->
+                <div class="scb-showroom-note">
+                  <p>
+                    <span class="scb-showroom-note__tag">Showroom Note</span>
+                    The listings below highlight signature automobiles we deal in, complete with
+                    specifications and SOLD labelling. Reach out on WhatsApp or visit Grand Trunk
+                    Road for today’s confirmed showroom stock.
+                  </p>
+                  <span class="scb-showroom-note__desk">Jalandhar Desk · +91 8303100001</span>
+                </div>
+
+                <!-- Filter & Sort Toolbar -->
+                <div class="scb-toolbar">
+                  <div class="scb-toolbar__top">
+                    <div class="scb-toolbar__search scb-input-icon-wrap">
+                      <svg
+                        width="16"
+                        height="16"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2"
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        aria-hidden="true"
+                      >
+                        <circle cx="11" cy="11" r="8" />
+                        <path d="m21 21-4.3-4.3" />
+                      </svg>
+                      <input
+                        id="inventory-search"
+                        type="search"
+                        placeholder="Search brand, model, colour, or year..."
+                        aria-label="Search vehicle inventory"
+                        class="scb-control scb-control--search"
+                      />
+                    </div>
+
+                    <div class="scb-toolbar__price">
+                      <select
+                        id="inventory-price"
+                        aria-label="Filter by price range"
+                        class="scb-control"
+                      >
+                        <option value="all">All Prices</option>
+                        <option value="under-15">Under ₹ 15 Lakh</option>
+                        <option value="15-to-25">₹ 15 Lakh – ₹ 25 Lakh</option>
+                        <option value="above-25">Above ₹ 25 Lakh</option>
+                      </select>
+                    </div>
+
+                    <div class="scb-toolbar__sort">
+                      <select id="inventory-sort" aria-label="Sort vehicles" class="scb-control">
+                        <option value="featured">Sort: Featured</option>
+                        <option value="price-asc">Price: Low to High</option>
+                        <option value="price-desc">Price: High to Low</option>
+                      </select>
+                    </div>
+
+                    <div class="scb-toolbar__sold">
+                      <button type="button" id="inventory-sold-toggle" class="scb-sold-toggle">
+                        Include Sold
+                      </button>
+                    </div>
+                  </div>
+
+                  <div class="scb-toolbar__bottom">
+                    <div class="scb-fuel-row">
+                      <span class="scb-fuel-label">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="21" x2="14" y1="4" y2="4" /><line x1="10" x2="3" y1="4" y2="4" /><line x1="21" x2="12" y1="12" y2="12" /><line x1="8" x2="3" y1="12" y2="12" /><line x1="21" x2="16" y1="20" y2="20" /><line x1="12" x2="3" y1="20" y2="20" /><line x1="14" x2="14" y1="2" y2="6" /><line x1="8" x2="8" y1="10" y2="14" /><line x1="16" x2="16" y1="18" y2="22" /></svg>
+                        <span>Fuel:</span>
+                      </span>
+                      <div class="scb-fuel-segmented" role="group" aria-label="Filter by fuel type">
+                        <button type="button" class="scb-fuel-btn is-active" data-fuel-option="All">All</button>
+                        <button type="button" class="scb-fuel-btn" data-fuel-option="Diesel">Diesel</button>
+                        <button type="button" class="scb-fuel-btn" data-fuel-option="Petrol">Petrol</button>
+                        <button type="button" class="scb-fuel-btn" data-fuel-option="Hybrid">Hybrid</button>
+                        <button type="button" class="scb-fuel-btn" data-fuel-option="Electric">Electric</button>
+                      </div>
+                    </div>
+
+                    <div class="scb-toolbar__meta">
+                      <span id="inventory-count" class="tabular-nums">Showing 5 of 5</span>
+                      <button type="button" id="inventory-reset-btn" class="scb-reset-btn" hidden>
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8" /><path d="M3 3v5h5" /></svg>
+                        <span>Reset</span>
+                      </button>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Dynamic Vanilla-JS Rendered Inventory Grid -->
+                <div id="inventory-grid" class="scb-inventory-grid"></div>
+
+                <!-- Empty State (shown when filters match 0 cars) -->
+                <div id="inventory-empty" class="scb-empty-state" hidden>
+                  <h3>No matching listings in this filter view</h3>
+                  <p>
+                    Clear your current filters or message Singh Car Bazar directly — our Jalandhar
+                    showroom handles a wider range of marques and incoming vehicles.
+                  </p>
+                  <div class="scb-empty-state__btns">
+                    <button type="button" id="inventory-clear-empty" class="scb-btn scb-btn-outline">
+                      <span>Clear Filters</span>
+                    </button>
+                    <a
+                      href="https://wa.me/918303100001?text=Hello%20Singh%20Car%20Bazar%2C%20I%20am%20looking%20for%20a%20specific%20pre-owned%20car.%20Could%20you%20help%20me%20check%20current%20stock%3F"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="scb-btn scb-btn-emerald"
+                    >
+                      <span>Request Specific Car on WhatsApp</span>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </section>
+          </div>
+        </div>
+
+        <!-- =================================================================
+             05 · WHY CHOOSE SINGH CAR BAZAR (#why-choose)
+             ================================================================= -->
+        <div class="scb-band-white">
+          <div class="scb-section-transition">
+            <section id="why-choose">
+              <div class="scb-divider">
+                <div class="scb-container scb-divider__inner">
+                  <div class="scb-divider__row">
+                    <div class="scb-divider__clip">
+                      <span class="scb-divider__num tabular-nums">04</span>
+                    </div>
+                    <div class="scb-divider__line" aria-hidden="true">
+                      <span class="scb-divider__line-accent"></span>
+                    </div>
+                    <div class="scb-divider__clip">
+                      <span class="scb-divider__label">Why Choose Singh Car Bazar</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="scb-container scb-sec-body">
+                <div class="scb-why-grid">
+                  <div class="scb-why__left">
+                    <p class="scb-kicker-crimson scb-mb-16">The Singh Car Bazar Standard</p>
+                    <h2 class="scb-h2 text-balance scb-mb-24">
+                      Experience That Makes <em>the Difference.</em>
+                    </h2>
+                    <p class="scb-lead scb-max-w-md scb-mb-32">
+                      Acquiring a pre-owned automobile is an exercise in confidence. Every pillar
+                      of our dealership reflects thirty-three years of standing behind our word in
+                      Jalandhar.
+                    </p>
+
+                    <div class="scb-why__banner">
+                      <div>
+                        <span class="scb-why__banner-fig tabular-nums">1993</span>
+                        <span class="scb-why__banner-sub">Year Founded</span>
+                      </div>
+                      <div class="scb-why__banner-sep" aria-hidden="true"></div>
+                      <div>
+                        <span class="scb-why__banner-fig">2nd Hand Cars</span>
+                        <span class="scb-why__banner-sub">Jalandhar Dealership</span>
+                      </div>
+                    </div>
+
+                    <div class="scb-why__ctas">
+                      <a href="#contact" class="scb-btn scb-btn-crimson">
+                        <span>Visit Showroom</span>
+                      </a>
+                      <a href="#testimonials" class="scb-btn scb-btn-outline">
+                        <span>Happy Customers</span>
+                      </a>
+                    </div>
+                  </div>
+
+                  <div class="scb-why__right">
+                    <div class="scb-pillars-grid">
+                      <!-- Pillar 01 -->
+                      <div class="scb-pillar-card scb-reveal">
+                        <div class="scb-pillar-card__top">
+                          <div class="scb-pillar-card__icon">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="6" /><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11" /></svg>
+                          </div>
+                          <span class="scb-pillar-card__num tabular-nums">01</span>
+                        </div>
+                        <h3 class="scb-pillar-card__title">Established Since 1993</h3>
+                        <p class="scb-pillar-card__desc">
+                          Over three decades of dedicated presence in Jalandhar’s pre-owned
+                          automobile market, shaped by consistent ethics and industry depth.
+                        </p>
+                      </div>
+
+                      <!-- Pillar 02 -->
+                      <div class="scb-pillar-card scb-reveal scb-delay-1">
+                        <div class="scb-pillar-card__top">
+                          <div class="scb-pillar-card__icon">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z" /><path d="m9 12 2 2 4-4" /></svg>
+                          </div>
+                          <span class="scb-pillar-card__num tabular-nums">02</span>
+                        </div>
+                        <h3 class="scb-pillar-card__title">Quality-Focused Selection</h3>
+                        <p class="scb-pillar-card__desc">
+                          A careful, quality-conscious approach to every vehicle we
+                          present—prioritising well-maintained automobiles with transparent
+                          backgrounds.
+                        </p>
+                      </div>
+
+                      <!-- Pillar 03 -->
+                      <div class="scb-pillar-card scb-reveal scb-delay-2">
+                        <div class="scb-pillar-card__top">
+                          <div class="scb-pillar-card__icon">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.4 2.9A3.7 3.7 0 0 0 2 12v4c0 .6.4 1 1 1h2" /><circle cx="7" cy="17" r="2" /><path d="M9 17h6" /><circle cx="17" cy="17" r="2" /></svg>
+                          </div>
+                          <span class="scb-pillar-card__num tabular-nums">03</span>
+                        </div>
+                        <h3 class="scb-pillar-card__title">Multiple Automobile Brands</h3>
+                        <p class="scb-pillar-card__desc">
+                          Access to vehicles across leading domestic and international marques, from
+                          everyday family cars to premium and luxury automobiles.
+                        </p>
+                      </div>
+
+                      <!-- Pillar 04 -->
+                      <div class="scb-pillar-card scb-reveal scb-delay-3">
+                        <div class="scb-pillar-card__top">
+                          <div class="scb-pillar-card__icon">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m11 17 2 2a1 1 0 1 0 3-3" /><path d="m14 14 2.5 2.5a1 1 0 1 0 3-3l-3.88-3.88a3 3 0 0 0-4.24 0l-.88.88a1 1 0 1 1-3-3l2.81-2.81a5.79 5.79 0 0 1 7.06-.87l.47.28a2 2 0 0 0 1.42.25L21 4" /><path d="m21 3 1 11h-2" /><path d="M3 3 2 14l6.5 6.5a1 1 0 1 0 3-3" /><path d="M3 4h8" /></svg>
+                          </div>
+                          <span class="scb-pillar-card__num tabular-nums">04</span>
+                        </div>
+                        <h3 class="scb-pillar-card__title">Customer Relationships</h3>
+                        <p class="scb-pillar-card__desc">
+                          A trusted 2nd hand car dealership built on personal guidance, honest
+                          conversations, and relationships that extend across generations of
+                          drivers.
+                        </p>
+                      </div>
+
+                      <!-- Pillar 05 -->
+                      <div class="scb-pillar-card scb-reveal scb-delay-4">
+                        <div class="scb-pillar-card__top">
+                          <div class="scb-pillar-card__icon">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8" /><path d="M21 3v5h-5" /><path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16" /><path d="M8 16H3v5" /></svg>
+                          </div>
+                          <span class="scb-pillar-card__num tabular-nums">05</span>
+                        </div>
+                        <h3 class="scb-pillar-card__title">Exchange Assistance</h3>
+                        <p class="scb-pillar-card__desc">
+                          Straightforward evaluation and exchange support for motorists looking to
+                          transition smoothly from their current car to their next.
+                        </p>
+                      </div>
+
+                      <!-- Pillar 06 -->
+                      <div class="scb-pillar-card scb-reveal scb-delay-5">
+                        <div class="scb-pillar-card__top">
+                          <div class="scb-pillar-card__icon">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="3" x2="21" y1="22" y2="22" /><line x1="6" x2="6" y1="18" y2="11" /><line x1="10" x2="10" y1="18" y2="11" /><line x1="14" x2="14" y1="18" y2="11" /><line x1="18" x2="18" y1="18" y2="11" /><polygon points="12 2 20 7 4 7" /></svg>
+                          </div>
+                          <span class="scb-pillar-card__num tabular-nums">06</span>
+                        </div>
+                        <h3 class="scb-pillar-card__title">Financing Assistance</h3>
+                        <p class="scb-pillar-card__desc">
+                          Practical assistance in exploring suitable pre-owned vehicle financing
+                          options tailored around your ownership requirements.
+                        </p>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </section>
+          </div>
+        </div>
+
+        <!-- =================================================================
+             06 · OUR SERVICES (#services)
+             ================================================================= -->
+        <div class="scb-band-surface">
+          <div class="scb-section-transition">
+            <section id="services">
+              <div class="scb-divider scb-divider--surface">
+                <div class="scb-container scb-divider__inner">
+                  <div class="scb-divider__row">
+                    <div class="scb-divider__clip">
+                      <span class="scb-divider__num tabular-nums">05</span>
+                    </div>
+                    <div class="scb-divider__line" aria-hidden="true">
+                      <span class="scb-divider__line-accent"></span>
+                    </div>
+                    <div class="scb-divider__clip">
+                      <span class="scb-divider__label">Our Services</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="scb-container scb-sec-body">
+                <div class="scb-services-header">
+                  <div class="scb-services-header__l">
+                    <h2 class="scb-h2 text-balance">
+                      More Than Just <em>Buying a Car.</em>
+                    </h2>
+                  </div>
+                  <div class="scb-services-header__r">
+                    <p class="scb-lead">
+                      From choosing the right pre-owned automobile to exchange evaluation, financing
+                      guidance, and ownership paperwork, our team supports every stage of the
+                      journey.
+                    </p>
+                  </div>
+                </div>
+
+                <div class="scb-services-grid">
+                  <!-- Service 01 -->
+                  <div class="scb-service-card scb-reveal">
+                    <div>
+                      <div class="scb-pillar-card__top">
+                        <div class="scb-service-card__icon">
+                          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m21 8-2 2-1.5-3.7A2 2 0 0 0 15.646 5H8.4a2 2 0 0 0-1.903 1.257L5 10 3 8" /><path d="M7 14h.01" /><path d="M17 14h.01" /><rect width="18" height="8" x="3" y="10" rx="2" /><path d="M5 18v2" /><path d="M19 18v2" /></svg>
+                        </div>
+                        <span class="scb-pillar-card__num tabular-nums">01</span>
+                      </div>
+                      <h3 class="scb-pillar-card__title">Buy a Pre-Owned Car</h3>
+                      <p class="scb-pillar-card__desc">
+                        Browse a thoughtfully selected range of pre-owned sedans, SUVs, and luxury
+                        automobiles backed by over three decades of dealership expertise.
+                      </p>
+                    </div>
+                    <div>
+                      <a href="#inventory" class="scb-btn scb-btn-outline scb-btn-icon-tr scb-service-card__cta">
+                        <span>Explore Collection</span>
+                        <svg class="scb-arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10" /><path d="M7 17 17 7" /></svg>
+                      </a>
+                    </div>
+                  </div>
+
+                  <!-- Service 02 -->
+                  <div class="scb-service-card scb-reveal scb-delay-1">
+                    <div>
+                      <div class="scb-pillar-card__top">
+                        <div class="scb-service-card__icon">
+                          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.586 17.414A2 2 0 0 0 2 18.828V21a1 1 0 0 0 1 1h3a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h1a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h.172a2 2 0 0 0 1.414-.586l.814-.814a6.5 6.5 0 1 0-4-4z" /><circle cx="16.5" cy="7.5" r=".5" fill="currentColor" /></svg>
+                        </div>
+                        <span class="scb-pillar-card__num tabular-nums">02</span>
+                      </div>
+                      <h3 class="scb-pillar-card__title">Sell Your Car</h3>
+                      <p class="scb-pillar-card__desc">
+                        Share your vehicle details for a convenient evaluation and a
+                        straightforward, transparent selling experience directly with our team.
+                      </p>
+                    </div>
+                    <div>
+                      <a href="#sell-your-car" class="scb-btn scb-btn-outline-crimson scb-btn-icon-tr scb-service-card__cta">
+                        <span>Submit Details</span>
+                        <svg class="scb-arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10" /><path d="M7 17 17 7" /></svg>
+                      </a>
+                    </div>
+                  </div>
+
+                  <!-- Service 03 -->
+                  <div class="scb-service-card scb-reveal scb-delay-2">
+                    <div>
+                      <div class="scb-pillar-card__top">
+                        <div class="scb-service-card__icon">
+                          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 0 0-9-9 9.75 9.75 0 0 0-6.74 2.74L3 8" /><path d="M3 3v5h5" /><path d="M3 12a9 9 0 0 0 9 9 9.75 9.75 0 0 0 6.74-2.74L21 16" /><path d="M16 16h5v5" /></svg>
+                        </div>
+                        <span class="scb-pillar-card__num tabular-nums">03</span>
+                      </div>
+                      <h3 class="scb-pillar-card__title">Exchange Your Vehicle</h3>
+                      <p class="scb-pillar-card__desc">
+                        Upgrade seamlessly by exchanging your existing automobile towards another
+                        vehicle from our collection with guided valuation support.
+                      </p>
+                    </div>
+                    <div>
+                      <a
+                        href="https://wa.me/918303100001?text=Hello%20Singh%20Car%20Bazar%2C%20I%20would%20like%20to%20enquire%20about%20exchanging%20my%20current%20car.%20Please%20guide%20me%20on%20the%20process."
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="scb-btn scb-btn-outline scb-btn-icon-tr scb-service-card__cta"
+                      >
+                        <span>Enquire About Exchange</span>
+                        <svg class="scb-arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10" /><path d="M7 17 17 7" /></svg>
+                      </a>
+                    </div>
+                  </div>
+
+                  <!-- Service 04 -->
+                  <div class="scb-service-card scb-reveal scb-delay-3">
+                    <div>
+                      <div class="scb-pillar-card__top">
+                        <div class="scb-service-card__icon">
+                          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="3" x2="21" y1="22" y2="22" /><line x1="6" x2="6" y1="18" y2="11" /><line x1="10" x2="10" y1="18" y2="11" /><line x1="14" x2="14" y1="18" y2="11" /><line x1="18" x2="18" y1="18" y2="11" /><polygon points="12 2 20 7 4 7" /></svg>
+                        </div>
+                        <span class="scb-pillar-card__num tabular-nums">04</span>
+                      </div>
+                      <h3 class="scb-pillar-card__title">Financing Assistance</h3>
+                      <p class="scb-pillar-card__desc">
+                        Receive dedicated assistance in understanding and arranging suitable vehicle
+                        financing options to make ownership effortless.
+                      </p>
+                    </div>
+                    <div>
+                      <a
+                        href="https://wa.me/918303100001?text=Hello%20Singh%20Car%20Bazar%2C%20I%20would%20like%20to%20know%20more%20about%20car%20financing%20assistance%20for%20purchasing%20a%20pre-owned%20vehicle."
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="scb-btn scb-btn-outline-crimson scb-btn-icon-tr scb-service-card__cta"
+                      >
+                        <span>Discuss Financing</span>
+                        <svg class="scb-arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10" /><path d="M7 17 17 7" /></svg>
+                      </a>
+                    </div>
+                  </div>
+
+                  <!-- Service 05 -->
+                  <div class="scb-service-card scb-reveal scb-delay-4">
+                    <div>
+                      <div class="scb-pillar-card__top">
+                        <div class="scb-service-card__icon">
+                          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" /><path d="m9 12 2 2 4-4" /></svg>
+                        </div>
+                        <span class="scb-pillar-card__num tabular-nums">05</span>
+                      </div>
+                      <h3 class="scb-pillar-card__title">Warranty Assistance</h3>
+                      <p class="scb-pillar-card__desc">
+                        Guidance on available warranty assistance options where applicable so you
+                        can drive forward with clarity and confidence.
+                      </p>
+                    </div>
+                    <div>
+                      <a
+                        href="https://wa.me/918303100001?text=Hello%20Singh%20Car%20Bazar%2C%20please%20share%20details%20regarding%20warranty%20assistance%20options%20available%20on%20pre-owned%20vehicles."
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="scb-btn scb-btn-outline scb-btn-icon-tr scb-service-card__cta"
+                      >
+                        <span>Ask About Warranty</span>
+                        <svg class="scb-arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10" /><path d="M7 17 17 7" /></svg>
+                      </a>
+                    </div>
+                  </div>
+
+                  <!-- Service 06 -->
+                  <div class="scb-service-card scb-reveal scb-delay-5">
+                    <div>
+                      <div class="scb-pillar-card__top">
+                        <div class="scb-service-card__icon">
+                          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 22h14a2 2 0 0 0 2-2V7l-5-5H6a2 2 0 0 0-2 2v4" /><path d="M14 2v4a2 2 0 0 0 2 2h4" /><path d="m3 15 2 2 4-4" /></svg>
+                        </div>
+                        <span class="scb-pillar-card__num tabular-nums">06</span>
+                      </div>
+                      <h3 class="scb-pillar-card__title">Documentation &amp; Transfer Assistance</h3>
+                      <p class="scb-pillar-card__desc">
+                        End-to-end assistance with vehicle paperwork and ownership transfer
+                        formalities where applicable for a smooth, properly documented handover.
+                      </p>
+                    </div>
+                    <div>
+                      <a
+                        href="https://wa.me/918303100001?text=Hello%20Singh%20Car%20Bazar%2C%20I%20have%20a%20query%20regarding%20vehicle%20documentation%20and%20ownership%20transfer%20assistance."
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="scb-btn scb-btn-outline-crimson scb-btn-icon-tr scb-service-card__cta"
+                      >
+                        <span>Enquire Now</span>
+                        <svg class="scb-arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10" /><path d="M7 17 17 7" /></svg>
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </section>
+          </div>
+        </div>
+
+        <!-- =================================================================
+             07 · SELL YOUR CAR (#sell-your-car)
+             ================================================================= -->
+        <div class="scb-band-white">
+          <div class="scb-section-transition">
+            <section id="sell-your-car">
+              <div class="scb-divider">
+                <div class="scb-container scb-divider__inner">
+                  <div class="scb-divider__row">
+                    <div class="scb-divider__clip">
+                      <span class="scb-divider__num tabular-nums">06</span>
+                    </div>
+                    <div class="scb-divider__line" aria-hidden="true">
+                      <span class="scb-divider__line-accent"></span>
+                    </div>
+                    <div class="scb-divider__clip">
+                      <span class="scb-divider__label">Sell or Exchange</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="scb-container scb-sec-body">
+                <div class="scb-split-12">
+                  <div class="scb-col-5">
+                    <h2 class="scb-h2 text-balance scb-mb-24">
+                      Looking to Sell <em>Your Car?</em>
+                    </h2>
+                    <p class="scb-lead scb-max-w-md scb-mb-32">
+                      Connect with Singh Car Bazar for a convenient vehicle evaluation and selling
+                      enquiry.
+                    </p>
+
+                    <div class="scb-sell-notes">
+                      <div>
+                        <h3 class="scb-text-crimson">Direct Showroom Evaluation</h3>
+                        <p>
+                          Share your car’s essential details below. Submitting prepares a complete
+                          WhatsApp message directly to our dealership desk.
+                        </p>
+                      </div>
+                      <div>
+                        <h3 class="scb-text-blue">Seamless Upgrade &amp; Exchange</h3>
+                        <p>
+                          Planning to exchange your existing vehicle for another automobile? Mention
+                          your preferred next car in the additional information field.
+                        </p>
+                      </div>
+                      <div class="scb-why__ctas">
+                        <a href="tel:+918303100001" class="scb-btn scb-btn-amber">
+                          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" /></svg>
+                          <span>Call for Valuation</span>
+                        </a>
+                        <a
+                          href="https://wa.me/918303100001?text=Hello%20Singh%20Car%20Bazar%2C%20I%20would%20like%20to%20get%20a%20valuation%20for%20selling%20or%20exchanging%20my%20car."
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          class="scb-btn scb-btn-emerald"
+                        >
+                          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" /></svg>
+                          <span>Quick WhatsApp</span>
+                        </a>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="scb-col-7 scb-form-card scb-form-card--lg">
+                    <form id="sell-car-form" class="scb-form" novalidate>
+                      <div class="scb-form-row-2">
+                        <div>
+                          <label for="sell-name" class="scb-label">
+                            Customer Name <span>*</span>
+                          </label>
+                          <input
+                            id="sell-name"
+                            name="name"
+                            type="text"
+                            placeholder="Your full name"
+                            class="scb-input"
+                          />
+                          <p class="scb-error-msg" data-error-for="name"></p>
+                        </div>
+
+                        <div>
+                          <label for="sell-phone" class="scb-label">
+                            Phone Number <span>*</span>
+                          </label>
+                          <input
+                            id="sell-phone"
+                            name="phone"
+                            type="tel"
+                            placeholder="+91 98XXXXXXXX"
+                            class="scb-input tabular-nums"
+                          />
+                          <p class="scb-error-msg" data-error-for="phone"></p>
+                        </div>
+                      </div>
+
+                      <div class="scb-form-row-2">
+                        <div>
+                          <label for="sell-manufacturer" class="scb-label">
+                            Car Manufacturer <span>*</span>
+                          </label>
+                          <input
+                            id="sell-manufacturer"
+                            name="manufacturer"
+                            list="scb-brand-suggestions"
+                            type="text"
+                            placeholder="e.g., Toyota, Mahindra, Hyundai"
+                            class="scb-input"
+                          />
+                          <datalist id="scb-brand-suggestions">
+                            <option value="Toyota"></option>
+                            <option value="Hyundai"></option>
+                            <option value="Kia"></option>
+                            <option value="Mahindra"></option>
+                            <option value="Honda"></option>
+                            <option value="Mercedes-Benz"></option>
+                            <option value="Porsche"></option>
+                            <option value="Škoda"></option>
+                            <option value="Maruti Suzuki"></option>
+                          </datalist>
+                          <p class="scb-error-msg" data-error-for="manufacturer"></p>
+                        </div>
+
+                        <div>
+                          <label for="sell-model" class="scb-label">
+                            Car Model <span>*</span>
+                          </label>
+                          <input
+                            id="sell-model"
+                            name="model"
+                            type="text"
+                            placeholder="e.g., Fortuner, Creta, Thar"
+                            class="scb-input"
+                          />
+                          <p class="scb-error-msg" data-error-for="model"></p>
+                        </div>
+                      </div>
+
+                      <div class="scb-form-row-3">
+                        <div>
+                          <label for="sell-year" class="scb-label">
+                            Manufacturing Year <span>*</span>
+                          </label>
+                          <input
+                            id="sell-year"
+                            name="year"
+                            type="number"
+                            min="1995"
+                            max="2027"
+                            placeholder="e.g., 2021"
+                            class="scb-input tabular-nums"
+                          />
+                          <p class="scb-error-msg" data-error-for="year"></p>
+                        </div>
+
+                        <div>
+                          <label for="sell-km" class="scb-label">
+                            Approx. Kilometres <span>*</span>
+                          </label>
+                          <input
+                            id="sell-km"
+                            name="kilometres"
+                            type="text"
+                            placeholder="e.g., 42,000 km"
+                            class="scb-input tabular-nums"
+                          />
+                          <p class="scb-error-msg" data-error-for="kilometres"></p>
+                        </div>
+
+                        <div>
+                          <label for="sell-price" class="scb-label">Expected Selling Price</label>
+                          <input
+                            id="sell-price"
+                            name="expectedPrice"
+                            type="text"
+                            placeholder="e.g., ₹ 12.5 Lakh"
+                            class="scb-input tabular-nums"
+                          />
+                        </div>
+                      </div>
+
+                      <div>
+                        <label for="sell-info" class="scb-label">Additional Information</label>
+                        <textarea
+                          id="sell-info"
+                          name="additionalInfo"
+                          rows="3"
+                          placeholder="Variant, fuel type, transmission, ownership count, or exchange preferences..."
+                          class="scb-textarea"
+                        ></textarea>
+                      </div>
+
+                      <div class="scb-form__submit-row">
+                        <button type="submit" class="scb-btn scb-btn-crimson scb-btn-icon-tr">
+                          <span>Submit Enquiry</span>
+                          <svg class="scb-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10" /><path d="M7 17 17 7" /></svg>
+                        </button>
+                        <span class="scb-form__hint">
+                          Prepares a direct WhatsApp message to +91 8303100001
+                        </span>
+                      </div>
+                    </form>
+
+                    <!-- Honest WhatsApp handoff panel -->
+                    <div id="sell-handoff" class="scb-handoff" role="status" hidden>
+                      <div class="scb-handoff__top">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10" /><path d="m9 12 2 2 4-4" /></svg>
+                        <div>
+                          <h4 class="scb-handoff__title">
+                            Your enquiry message is ready to send via WhatsApp
+                          </h4>
+                          <p class="scb-handoff__text">
+                            Nothing has been transmitted automatically yet. Click below to open
+                            WhatsApp with your vehicle details pre-filled for Singh Car Bazar.
+                          </p>
+                        </div>
+                      </div>
+                      <div class="scb-handoff__actions">
+                        <a
+                          id="sell-handoff-link"
+                          href="https://wa.me/918303100001"
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          class="scb-btn scb-btn-emerald"
+                        >
+                          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" /></svg>
+                          <span>Open WhatsApp &amp; Send Enquiry</span>
+                        </a>
+                        <a href="tel:+918303100001" class="scb-handoff__call">
+                          Or call +91 8303100001
+                        </a>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </section>
+          </div>
+        </div>
+
+        <!-- =================================================================
+             08 · HAPPY CUSTOMERS & REVIEWS (#testimonials)
+             ================================================================= -->
+        <div class="scb-band-surface">
+          <div class="scb-section-transition">
+            <section id="testimonials">
+              <div class="scb-divider scb-divider--surface">
+                <div class="scb-container scb-divider__inner">
+                  <div class="scb-divider__row">
+                    <div class="scb-divider__clip">
+                      <span class="scb-divider__num tabular-nums">07</span>
+                    </div>
+                    <div class="scb-divider__line" aria-hidden="true">
+                      <span class="scb-divider__line-accent"></span>
+                    </div>
+                    <div class="scb-divider__clip">
+                      <span class="scb-divider__label">Happy Customers &amp; Reviews</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="scb-container scb-sec-body">
+                <div class="scb-sec-header-row">
+                  <div class="scb-max-w-2xl scb-reveal">
+                    <div class="scb-customers-kicker">
+                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" /><path d="M12 5 9.04 7.96a2.17 2.17 0 0 0 0 3.08c.82.82 2.13.85 3 .07l2.07-1.9a2.82 2.82 0 0 1 3.79 0l2.96 2.66" /><path d="m18 15-2-2" /><path d="m15 18-2-2" /></svg>
+                      <span class="scb-kicker-crimson">Real Handovers · Jalandhar Showroom</span>
+                    </div>
+                    <h2 class="scb-h2 text-balance scb-mb-16">
+                      Happy <em>Customers</em>
+                    </h2>
+                    <p class="scb-lead">
+                      Every key handover at Singh Car Bazar represents a relationship built on
+                      honesty and care. Celebrate real delivery moments with families and drivers
+                      across Punjab.
+                    </p>
+                  </div>
+
+                  <div class="scb-sec-header-btns scb-reveal scb-delay-1">
+                    <a
+                      href="https://maps.app.goo.gl/awfLmUhx4Dn5RKWb6"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="scb-btn scb-btn-royal scb-btn-icon-tr"
+                    >
+                      <span>Read Google Reviews</span>
+                      <svg class="scb-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10" /><path d="M7 17 17 7" /></svg>
+                    </a>
+                    <a
+                      href="https://wa.me/918303100001?text=Hello%20Singh%20Car%20Bazar%2C%20I%20saw%20your%20Happy%20Customers%20deliveries%20on%20your%20website%20and%20would%20like%20to%20enquire%20about%20buying%20a%20car."
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="scb-btn scb-btn-emerald"
+                    >
+                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" /></svg>
+                      <span>Book Your Car</span>
+                    </a>
+                  </div>
+                </div>
+
+                <!-- 6 Real Happy Customer Delivery Photos -->
+                <div class="scb-customers-grid">
+                  <!-- Customer Photo 1 -->
+                  <button
+                    type="button"
+                    class="scb-customer-card scb-hover-group scb-reveal"
+                    data-lightbox-group="customers"
+                    data-lightbox-index="0"
+                    aria-label="View full photo: Toyota SUV Handover"
+                  >
+                    <span class="scb-customer-card__stripe" aria-hidden="true"></span>
+                    <div class="scb-customer-card__media">
+                      <img
+                        src="./assets/customers/customer-toyota-suv-evening.png"
+                        alt="Happy family receiving the ceremonial Singh Car Bazar key for their white Toyota SUV"
+                        loading="lazy"
+                        class="scb-img-zoom"
+                      />
+                      <div class="scb-customer-card__vignette" aria-hidden="true"></div>
+                      <span class="scb-customer-card__badge">Happy Customers</span>
+                      <span class="scb-customer-card__inspect">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m21 21-6-6m6 6v-4.8m0 4.8h-4.8" /><path d="M3 16.2V21m0 0h4.8M3 21l6-6" /><path d="M21 7.8V3m0 0h-4.8M21 3l-6 6" /><path d="M3 7.8V3m0 0h4.8M3 3l6 6" /></svg>
+                        <span>Inspect</span>
+                      </span>
+                    </div>
+                    <div class="scb-customer-card__body">
+                      <div class="scb-card-meta-row">
+                        <span class="scb-text-crimson">Showroom Delivery</span>
+                        <span class="scb-text-blue tabular-nums">01 / 06</span>
+                      </div>
+                      <h3 class="scb-customer-card__title">Toyota SUV Handover</h3>
+                      <p class="scb-customer-card__caption">
+                        Evening key handover ceremony with happy buyers at our Jalandhar showroom.
+                      </p>
+                    </div>
+                  </button>
+
+                  <!-- Customer Photo 2 -->
+                  <button
+                    type="button"
+                    class="scb-customer-card scb-hover-group scb-reveal scb-delay-1"
+                    data-lightbox-group="customers"
+                    data-lightbox-index="1"
+                    aria-label="View full photo: Mahindra Thar Delivery"
+                  >
+                    <span class="scb-customer-card__stripe" aria-hidden="true"></span>
+                    <div class="scb-customer-card__media">
+                      <img
+                        src="./assets/customers/customer-mahindra-thar.png"
+                        alt="Happy customers receiving keys to their black Mahindra Thar outside Singh Car Bazar"
+                        loading="lazy"
+                        class="scb-img-zoom"
+                      />
+                      <div class="scb-customer-card__vignette" aria-hidden="true"></div>
+                      <span class="scb-customer-card__badge">Happy Customers</span>
+                      <span class="scb-customer-card__inspect">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m21 21-6-6m6 6v-4.8m0 4.8h-4.8" /><path d="M3 16.2V21m0 0h4.8M3 21l6-6" /><path d="M21 7.8V3m0 0h-4.8M21 3l-6 6" /><path d="M3 7.8V3m0 0h4.8M3 3l6 6" /></svg>
+                        <span>Inspect</span>
+                      </span>
+                    </div>
+                    <div class="scb-customer-card__body">
+                      <div class="scb-card-meta-row">
+                        <span class="scb-text-crimson">Showroom Delivery</span>
+                        <span class="scb-text-blue tabular-nums">02 / 06</span>
+                      </div>
+                      <h3 class="scb-customer-card__title">Mahindra Thar Delivery</h3>
+                      <p class="scb-customer-card__caption">
+                        Delivering a black Mahindra Thar outside Singh Car Bazar on Grand Trunk Road.
+                      </p>
+                    </div>
+                  </button>
+
+                  <!-- Customer Photo 3 -->
+                  <button
+                    type="button"
+                    class="scb-customer-card scb-hover-group scb-reveal scb-delay-2"
+                    data-lightbox-group="customers"
+                    data-lightbox-index="2"
+                    aria-label="View full photo: Mahindra Scorpio Delivery"
+                  >
+                    <span class="scb-customer-card__stripe" aria-hidden="true"></span>
+                    <div class="scb-customer-card__media">
+                      <img
+                        src="./assets/customers/customer-mahindra-scorpio.png"
+                        alt="Happy buyers holding the Singh Car Bazar key in front of their white Mahindra Scorpio"
+                        loading="lazy"
+                        class="scb-img-zoom"
+                      />
+                      <div class="scb-customer-card__vignette" aria-hidden="true"></div>
+                      <span class="scb-customer-card__badge">Happy Customers</span>
+                      <span class="scb-customer-card__inspect">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m21 21-6-6m6 6v-4.8m0 4.8h-4.8" /><path d="M3 16.2V21m0 0h4.8M3 21l6-6" /><path d="M21 7.8V3m0 0h-4.8M21 3l-6 6" /><path d="M3 7.8V3m0 0h4.8M3 3l6 6" /></svg>
+                        <span>Inspect</span>
+                      </span>
+                    </div>
+                    <div class="scb-customer-card__body">
+                      <div class="scb-card-meta-row">
+                        <span class="scb-text-crimson">Showroom Delivery</span>
+                        <span class="scb-text-blue tabular-nums">03 / 06</span>
+                      </div>
+                      <h3 class="scb-customer-card__title">Mahindra Scorpio Delivery</h3>
+                      <p class="scb-customer-card__caption">
+                        Key handover celebration for a white Mahindra Scorpio at our Jalandhar showroom.
+                      </p>
+                    </div>
+                  </button>
+
+                  <!-- Customer Photo 4 -->
+                  <button
+                    type="button"
+                    class="scb-customer-card scb-hover-group scb-reveal"
+                    data-lightbox-group="customers"
+                    data-lightbox-index="3"
+                    aria-label="View full photo: Toyota Fortuner Delivery"
+                  >
+                    <span class="scb-customer-card__stripe" aria-hidden="true"></span>
+                    <div class="scb-customer-card__media">
+                      <img
+                        src="./assets/customers/customer-toyota-fortuner.png"
+                        alt="Family celebrating the delivery of their white Toyota Fortuner at Singh Car Bazar"
+                        loading="lazy"
+                        class="scb-img-zoom"
+                      />
+                      <div class="scb-customer-card__vignette" aria-hidden="true"></div>
+                      <span class="scb-customer-card__badge">Happy Customers</span>
+                      <span class="scb-customer-card__inspect">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m21 21-6-6m6 6v-4.8m0 4.8h-4.8" /><path d="M3 16.2V21m0 0h4.8M3 21l6-6" /><path d="M21 7.8V3m0 0h-4.8M21 3l-6 6" /><path d="M3 7.8V3m0 0h4.8M3 3l6 6" /></svg>
+                        <span>Inspect</span>
+                      </span>
+                    </div>
+                    <div class="scb-customer-card__body">
+                      <div class="scb-card-meta-row">
+                        <span class="scb-text-crimson">Showroom Delivery</span>
+                        <span class="scb-text-blue tabular-nums">04 / 06</span>
+                      </div>
+                      <h3 class="scb-customer-card__title">Toyota Fortuner Delivery</h3>
+                      <p class="scb-customer-card__caption">
+                        A proud family taking delivery of their white Toyota Fortuner from Singh Car Bazar.
+                      </p>
+                    </div>
+                  </button>
+
+                  <!-- Customer Photo 5 -->
+                  <button
+                    type="button"
+                    class="scb-customer-card scb-hover-group scb-reveal scb-delay-1"
+                    data-lightbox-group="customers"
+                    data-lightbox-index="4"
+                    aria-label="View full photo: Toyota Innova Crysta Delivery"
+                  >
+                    <span class="scb-customer-card__stripe" aria-hidden="true"></span>
+                    <div class="scb-customer-card__media">
+                      <img
+                        src="./assets/customers/customer-toyota-innova.png"
+                        alt="Happy customers posing with the Singh Car Bazar key in front of their silver Toyota Innova"
+                        loading="lazy"
+                        class="scb-img-zoom"
+                      />
+                      <div class="scb-customer-card__vignette" aria-hidden="true"></div>
+                      <span class="scb-customer-card__badge">Happy Customers</span>
+                      <span class="scb-customer-card__inspect">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m21 21-6-6m6 6v-4.8m0 4.8h-4.8" /><path d="M3 16.2V21m0 0h4.8M3 21l6-6" /><path d="M21 7.8V3m0 0h-4.8M21 3l-6 6" /><path d="M3 7.8V3m0 0h4.8M3 3l6 6" /></svg>
+                        <span>Inspect</span>
+                      </span>
+                    </div>
+                    <div class="scb-customer-card__body">
+                      <div class="scb-card-meta-row">
+                        <span class="scb-text-crimson">Showroom Delivery</span>
+                        <span class="scb-text-blue tabular-nums">05 / 06</span>
+                      </div>
+                      <h3 class="scb-customer-card__title">Toyota Innova Crysta Delivery</h3>
+                      <p class="scb-customer-card__caption">
+                        Handing over a silver Toyota Innova Crysta to happy customers in Jalandhar.
+                      </p>
+                    </div>
+                  </button>
+
+                  <!-- Customer Photo 6 -->
+                  <button
+                    type="button"
+                    class="scb-customer-card scb-hover-group scb-reveal scb-delay-2"
+                    data-lightbox-group="customers"
+                    data-lightbox-index="5"
+                    aria-label="View full photo: Hyundai Creta Delivery"
+                  >
+                    <span class="scb-customer-card__stripe" aria-hidden="true"></span>
+                    <div class="scb-customer-card__media">
+                      <img
+                        src="./assets/customers/customer-hyundai-creta.png"
+                        alt="Happy customers celebrating the delivery of their grey Hyundai Creta outside Singh Car Bazar"
+                        loading="lazy"
+                        class="scb-img-zoom"
+                      />
+                      <div class="scb-customer-card__vignette" aria-hidden="true"></div>
+                      <span class="scb-customer-card__badge">Happy Customers</span>
+                      <span class="scb-customer-card__inspect">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m21 21-6-6m6 6v-4.8m0 4.8h-4.8" /><path d="M3 16.2V21m0 0h4.8M3 21l6-6" /><path d="M21 7.8V3m0 0h-4.8M21 3l-6 6" /><path d="M3 7.8V3m0 0h4.8M3 3l6 6" /></svg>
+                        <span>Inspect</span>
+                      </span>
+                    </div>
+                    <div class="scb-customer-card__body">
+                      <div class="scb-card-meta-row">
+                        <span class="scb-text-crimson">Showroom Delivery</span>
+                        <span class="scb-text-blue tabular-nums">06 / 06</span>
+                      </div>
+                      <h3 class="scb-customer-card__title">Hyundai Creta Delivery</h3>
+                      <p class="scb-customer-card__caption">
+                        Another memorable showroom handover of a grey Hyundai Creta at Singh Car Bazar.
+                      </p>
+                    </div>
+                  </button>
+                </div>
+
+                <!-- Customer Reviews & Honest Verified Google Profile Band -->
+                <div class="scb-reviews-split">
+                  <div class="scb-reviews-dark scb-reveal">
+                    <div class="scb-reviews-dark__glow" aria-hidden="true"></div>
+                    <div>
+                      <span class="scb-reviews-dark__rule" aria-hidden="true"></span>
+                      <p class="scb-reviews-dark__kicker">Customer Reviews</p>
+                      <h3 class="scb-reviews-dark__heading">
+                        Trusted by Families. <em>Remembered for the Experience.</em>
+                      </h3>
+                      <p class="scb-reviews-dark__copy">
+                        Authentic client feedback is the strongest endorsement of our 33+ year
+                        heritage. Read firsthand public reviews posted directly by buyers and
+                        sellers on Google Maps.
+                      </p>
+                    </div>
+
+                    <div class="scb-reviews-dark__ctas">
+                      <a
+                        href="https://maps.app.goo.gl/awfLmUhx4Dn5RKWb6"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="scb-btn scb-btn-crimson scb-btn-icon-tr"
+                      >
+                        <span>View Google Reviews</span>
+                        <svg class="scb-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10" /><path d="M7 17 17 7" /></svg>
+                      </a>
+                      <a href="tel:+918303100001" class="scb-btn scb-btn-outline-light">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" /></svg>
+                        <span>Call Showroom</span>
+                      </a>
+                    </div>
+                  </div>
+
+                  <div class="scb-reviews-card scb-reveal scb-delay-1">
+                    <div>
+                      <div class="scb-reviews-card__head">
+                        <div>
+                          <p class="scb-kicker-crimson">Verified Public Listing</p>
+                          <h3 class="scb-reviews-card__title">Singh Car Bazar on Google Maps</h3>
+                        </div>
+                        <div class="scb-reviews-card__pin">
+                          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" /><circle cx="12" cy="10" r="3" /></svg>
+                        </div>
+                      </div>
+
+                      <p class="scb-reviews-card__copy">
+                        Alongside our real showroom delivery moments above, we link visitors
+                        directly to our public Google Business profile rather than displaying
+                        synthetic quotes or unverified claims. Explore genuine buyer reviews and
+                        directions on Google Maps.
+                      </p>
+
+                      <div class="scb-reviews-info-grid">
+                        <div class="scb-reviews-info-box">
+                          <span class="scb-reviews-info-box__label scb-text-blue">
+                            Showroom Address
+                          </span>
+                          <p>
+                            10, Grand Trunk Road, Near Desh Bhagat Hall, BMC Chowk, Civil Line,
+                            Jalandhar
+                          </p>
+                        </div>
+                        <div class="scb-reviews-info-box">
+                          <span class="scb-reviews-info-box__label scb-text-crimson">
+                            Showroom Hours
+                          </span>
+                          <p>
+                            Monday – Sunday<br />
+                            9:30 AM – 8:00 PM
+                          </p>
+                        </div>
+                      </div>
+                    </div>
+
+                    <div class="scb-reviews-card__foot">
+                      <a
+                        href="https://maps.app.goo.gl/awfLmUhx4Dn5RKWb6"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="scb-btn scb-btn-outline scb-btn-icon-tr"
+                      >
+                        <span>Open Google Profile</span>
+                        <svg class="scb-arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10" /><path d="M7 17 17 7" /></svg>
+                      </a>
+                      <a
+                        href="https://www.instagram.com/singh_car_bazar_official/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="scb-btn scb-btn-outline-crimson scb-btn-icon-tr"
+                      >
+                        <span>More Deliveries on Instagram</span>
+                        <svg class="scb-arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10" /><path d="M7 17 17 7" /></svg>
+                      </a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </section>
+          </div>
+        </div>
+
+        <!-- =================================================================
+             09 · ABOUT US (#about)
+             ================================================================= -->
+        <div class="scb-band-white">
+          <div class="scb-section-transition">
+            <section id="about">
+              <div class="scb-divider">
+                <div class="scb-container scb-divider__inner">
+                  <div class="scb-divider__row">
+                    <div class="scb-divider__clip">
+                      <span class="scb-divider__num tabular-nums">08</span>
+                    </div>
+                    <div class="scb-divider__line" aria-hidden="true">
+                      <span class="scb-divider__line-accent"></span>
+                    </div>
+                    <div class="scb-divider__clip">
+                      <span class="scb-divider__label">About Us</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="scb-container scb-sec-body">
+                <div class="scb-about-grid scb-reveal">
+                  <div class="scb-about__left">
+                    <p class="scb-kicker-crimson scb-mb-16">
+                      Established 1993 · 2nd Hand Car Dealership
+                    </p>
+                    <h2 class="scb-h2 text-balance">
+                      Rooted in Experience. <em>Built on Trust.</em>
+                    </h2>
+
+                    <div class="scb-about__story">
+                      <p>
+                        Singh Car Bazar began in 1993 as a modest automobile venture in Jalandhar,
+                        guided by a straightforward belief: every customer deserves honest advice,
+                        transparent dealings, and a well-kept vehicle they can rely on for years.
+                      </p>
+                      <p>
+                        Over the decades, with the dedication, contribution, and shared stewardship
+                        of the brothers, that modest beginning steadily grew into an established
+                        2nd hand car dealership recognised across Jalandhar and the surrounding
+                        region.
+                      </p>
+                      <p>
+                        Whether welcoming a first-time car buyer, assisting a family upgrading to a
+                        spacious SUV, or guiding a discerning enthusiast toward a luxury marque, we
+                        continue to operate with the same personal attention that has defined our
+                        name for over thirty-three years.
+                      </p>
+                    </div>
+
+                    <div class="scb-about__brands-wrap">
+                      <p class="scb-about__kicker">Automobiles We Deal In</p>
+                      <div class="scb-about__brands">
+                        <span>Toyota</span><span class="scb-ticker__slash" aria-hidden="true">/</span>
+                        <span>Hyundai</span><span class="scb-ticker__slash" aria-hidden="true">/</span>
+                        <span>Kia</span><span class="scb-ticker__slash" aria-hidden="true">/</span>
+                        <span>Mahindra</span><span class="scb-ticker__slash" aria-hidden="true">/</span>
+                        <span>Honda</span><span class="scb-ticker__slash" aria-hidden="true">/</span>
+                        <span>Mercedes-Benz</span><span class="scb-ticker__slash" aria-hidden="true">/</span>
+                        <span>Porsche</span><span class="scb-ticker__slash" aria-hidden="true">/</span>
+                        <span>Škoda</span><span class="scb-ticker__slash" aria-hidden="true">/</span>
+                        <span>Maruti Suzuki</span>
+                      </div>
+
+                      <div class="scb-about__ctas">
+                        <a href="#testimonials" class="scb-btn scb-btn-royal">
+                          <span>Meet Happy Customers</span>
+                        </a>
+                        <a
+                          href="https://maps.app.goo.gl/awfLmUhx4Dn5RKWb6"
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          class="scb-btn scb-btn-outline-crimson"
+                        >
+                          <span>Directions to Showroom</span>
+                        </a>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="scb-about__right">
+                    <div class="scb-emblem-card">
+                      <div class="scb-emblem-card__glow" aria-hidden="true"></div>
+                      <div class="scb-emblem-card__img-wrap">
+                        <img
+                          src="./assets/images/logo.jpg"
+                          alt="Singh Car Bazar — Established 1993 official dealership emblem"
+                          loading="lazy"
+                        />
+                      </div>
+                      <div class="scb-emblem-card__rule" aria-hidden="true"></div>
+                      <p class="scb-emblem-card__name">Singh Car Bazar</p>
+                      <p class="scb-emblem-card__sub">Established 1993 · Jalandhar, India</p>
+                      <p class="scb-emblem-card__tagline">
+                        A Legacy of Trust. A Standard of Excellence.
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </section>
+          </div>
+        </div>
+
+        <!-- =================================================================
+             10 · VISUAL SHOWCASE GALLERY (#gallery)
+             ================================================================= -->
+        <div class="scb-band-surface">
+          <div class="scb-section-transition">
+            <section id="gallery">
+              <div class="scb-divider scb-divider--surface">
+                <div class="scb-container scb-divider__inner">
+                  <div class="scb-divider__row">
+                    <div class="scb-divider__clip">
+                      <span class="scb-divider__num tabular-nums">09</span>
+                    </div>
+                    <div class="scb-divider__line" aria-hidden="true">
+                      <span class="scb-divider__line-accent"></span>
+                    </div>
+                    <div class="scb-divider__clip">
+                      <span class="scb-divider__label">Visual Showcase</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="scb-container scb-sec-body">
+                <div class="scb-sec-header-row">
+                  <div class="scb-max-w-2xl">
+                    <h2 class="scb-h2 text-balance scb-mb-16">
+                      Automotive Showcase <em>Gallery</em>
+                    </h2>
+                    <p class="scb-lead">
+                      Explore flagship SUVs, luxury marques, and our official dealership emblem.
+                      Follow our Instagram for real-time showroom arrivals and customer handovers.
+                    </p>
+                  </div>
+
+                  <div class="scb-sec-header-btns">
+                    <a
+                      href="https://www.instagram.com/singh_car_bazar_official/"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="scb-btn scb-btn-crimson scb-btn-icon-tr"
+                    >
+                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="20" x="2" y="2" rx="5" ry="5" /><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" /><line x1="17.5" x2="17.51" y1="6.5" y2="6.5" /></svg>
+                      <span>@singh_car_bazar_official</span>
+                      <svg class="scb-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10" /><path d="M7 17 17 7" /></svg>
+                    </a>
+                    <a href="#testimonials" class="scb-btn scb-btn-outline">
+                      <span>Customer Handovers</span>
+                    </a>
+                  </div>
+                </div>
+
+                <div class="scb-gallery-grid">
+                  <!-- Gallery 1 -->
+                  <button
+                    type="button"
+                    class="scb-gallery-card scb-hover-group scb-reveal"
+                    data-lightbox-group="gallery"
+                    data-lightbox-index="0"
+                    aria-label="Enlarge Flagship Luxury Showroom Lineup"
+                  >
+                    <div class="scb-card-media">
+                      <img
+                        src="./assets/images/luxury-showroom.jpg"
+                        alt="Modern luxury car showroom featuring a Range Rover, Land Rover Defender, Toyota Land Cruiser, and Mercedes-Benz lineup"
+                        loading="lazy"
+                        class="scb-img-zoom"
+                      />
+                      <span class="scb-gallery-card__expand" aria-hidden="true">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m21 21-6-6m6 6v-4.8m0 4.8h-4.8" /><path d="M3 16.2V21m0 0h4.8M3 21l6-6" /><path d="M21 7.8V3m0 0h-4.8M21 3l-6 6" /><path d="M3 7.8V3m0 0h4.8M3 3l6 6" /></svg>
+                      </span>
+                    </div>
+                    <div class="scb-gallery-card__body">
+                      <div class="scb-card-meta-row">
+                        <span class="scb-text-crimson">Showroom Gallery</span>
+                        <span class="scb-text-blue">Showcase</span>
+                      </div>
+                      <h3 class="scb-gallery-card__title">Flagship Luxury Showroom Lineup</h3>
+                      <p class="scb-gallery-card__caption">
+                        Range Rover, Land Rover Defender, Toyota Land Cruiser, and Mercedes-Benz
+                        flagship collection.
+                      </p>
+                    </div>
+                  </button>
+
+                  <!-- Gallery 2 -->
+                  <button
+                    type="button"
+                    class="scb-gallery-card scb-hover-group scb-reveal scb-delay-1"
+                    data-lightbox-group="gallery"
+                    data-lightbox-index="1"
+                    aria-label="Enlarge Toyota Fortuner"
+                  >
+                    <div class="scb-card-media">
+                      <img
+                        src="./assets/images/featured-fortuner.jpg"
+                        alt="Pearl white Toyota Fortuner photographed in a neutral stone studio"
+                        loading="lazy"
+                        class="scb-img-zoom"
+                      />
+                      <span class="scb-gallery-card__expand" aria-hidden="true">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m21 21-6-6m6 6v-4.8m0 4.8h-4.8" /><path d="M3 16.2V21m0 0h4.8M3 21l6-6" /><path d="M21 7.8V3m0 0h-4.8M21 3l-6 6" /><path d="M3 7.8V3m0 0h4.8M3 3l6 6" /></svg>
+                      </span>
+                    </div>
+                    <div class="scb-gallery-card__body">
+                      <div class="scb-card-meta-row">
+                        <span class="scb-text-crimson">Studio Showcase</span>
+                        <span class="scb-text-blue">Showcase</span>
+                      </div>
+                      <h3 class="scb-gallery-card__title">Toyota Fortuner</h3>
+                      <p class="scb-gallery-card__caption">
+                        Featured full-size SUV — enquire directly for confirmed showroom stock.
+                      </p>
+                    </div>
+                  </button>
+
+                  <!-- Gallery 3 -->
+                  <button
+                    type="button"
+                    class="scb-gallery-card scb-hover-group scb-reveal scb-delay-2"
+                    data-lightbox-group="gallery"
+                    data-lightbox-index="2"
+                    aria-label="Enlarge Mahindra Thar"
+                  >
+                    <div class="scb-card-media">
+                      <img
+                        src="./assets/images/featured-thar.jpg"
+                        alt="Obsidian black Mahindra Thar photographed in a neutral stone studio"
+                        loading="lazy"
+                        class="scb-img-zoom"
+                      />
+                      <span class="scb-gallery-card__expand" aria-hidden="true">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m21 21-6-6m6 6v-4.8m0 4.8h-4.8" /><path d="M3 16.2V21m0 0h4.8M3 21l6-6" /><path d="M21 7.8V3m0 0h-4.8M21 3l-6 6" /><path d="M3 7.8V3m0 0h4.8M3 3l6 6" /></svg>
+                      </span>
+                    </div>
+                    <div class="scb-gallery-card__body">
+                      <div class="scb-card-meta-row">
+                        <span class="scb-text-crimson">Studio Showcase</span>
+                        <span class="scb-text-blue">Showcase</span>
+                      </div>
+                      <h3 class="scb-gallery-card__title">Mahindra Thar</h3>
+                      <p class="scb-gallery-card__caption">
+                        Featured lifestyle 4x4 SUV — enquire directly for confirmed showroom stock.
+                      </p>
+                    </div>
+                  </button>
+
+                  <!-- Gallery 4 -->
+                  <button
+                    type="button"
+                    class="scb-gallery-card scb-hover-group scb-reveal"
+                    data-lightbox-group="gallery"
+                    data-lightbox-index="3"
+                    aria-label="Enlarge Mahindra Scorpio-N"
+                  >
+                    <div class="scb-card-media">
+                      <img
+                        src="./assets/images/featured-scorpion.jpg"
+                        alt="Midnight blue Mahindra Scorpio-N photographed in a neutral stone studio"
+                        loading="lazy"
+                        class="scb-img-zoom"
+                      />
+                      <span class="scb-gallery-card__expand" aria-hidden="true">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m21 21-6-6m6 6v-4.8m0 4.8h-4.8" /><path d="M3 16.2V21m0 0h4.8M3 21l6-6" /><path d="M21 7.8V3m0 0h-4.8M21 3l-6 6" /><path d="M3 7.8V3m0 0h4.8M3 3l6 6" /></svg>
+                      </span>
+                    </div>
+                    <div class="scb-gallery-card__body">
+                      <div class="scb-card-meta-row">
+                        <span class="scb-text-crimson">Studio Showcase</span>
+                        <span class="scb-text-blue">Showcase</span>
+                      </div>
+                      <h3 class="scb-gallery-card__title">Mahindra Scorpio-N</h3>
+                      <p class="scb-gallery-card__caption">
+                        Featured executive SUV — enquire directly for confirmed showroom stock.
+                      </p>
+                    </div>
+                  </button>
+
+                  <!-- Gallery 5 -->
+                  <button
+                    type="button"
+                    class="scb-gallery-card scb-hover-group scb-reveal scb-delay-1"
+                    data-lightbox-group="gallery"
+                    data-lightbox-index="4"
+                    aria-label="Enlarge Hyundai Creta"
+                  >
+                    <div class="scb-card-media">
+                      <img
+                        src="./assets/images/featured-creta.jpg"
+                        alt="Metallic silver Hyundai Creta photographed in a neutral stone studio"
+                        loading="lazy"
+                        class="scb-img-zoom"
+                      />
+                      <span class="scb-gallery-card__expand" aria-hidden="true">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m21 21-6-6m6 6v-4.8m0 4.8h-4.8" /><path d="M3 16.2V21m0 0h4.8M3 21l6-6" /><path d="M21 7.8V3m0 0h-4.8M21 3l-6 6" /><path d="M3 7.8V3m0 0h4.8M3 3l6 6" /></svg>
+                      </span>
+                    </div>
+                    <div class="scb-gallery-card__body">
+                      <div class="scb-card-meta-row">
+                        <span class="scb-text-crimson">Studio Showcase</span>
+                        <span class="scb-text-blue">Showcase</span>
+                      </div>
+                      <h3 class="scb-gallery-card__title">Hyundai Creta</h3>
+                      <p class="scb-gallery-card__caption">
+                        Featured contemporary urban SUV — enquire directly for confirmed showroom
+                        stock.
+                      </p>
+                    </div>
+                  </button>
+
+                  <!-- Gallery 6 -->
+                  <button
+                    type="button"
+                    class="scb-gallery-card scb-hover-group scb-reveal scb-delay-2"
+                    data-lightbox-group="gallery"
+                    data-lightbox-index="5"
+                    aria-label="Enlarge Singh Car Bazar — Est. 1993"
+                  >
+                    <div class="scb-card-media scb-gallery-card__media--brand">
+                      <img
+                        src="./assets/images/logo.jpg"
+                        alt="Official Singh Car Bazar emblem — Since 1993"
+                        loading="lazy"
+                        class="scb-img-zoom"
+                      />
+                      <span class="scb-gallery-card__expand" aria-hidden="true">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m21 21-6-6m6 6v-4.8m0 4.8h-4.8" /><path d="M3 16.2V21m0 0h4.8M3 21l6-6" /><path d="M21 7.8V3m0 0h-4.8M21 3l-6 6" /><path d="M3 7.8V3m0 0h4.8M3 3l6 6" /></svg>
+                      </span>
+                    </div>
+                    <div class="scb-gallery-card__body">
+                      <div class="scb-card-meta-row">
+                        <span class="scb-text-crimson">Brand Identity</span>
+                        <span class="scb-text-blue">Official</span>
+                      </div>
+                      <h3 class="scb-gallery-card__title">Singh Car Bazar — Est. 1993</h3>
+                      <p class="scb-gallery-card__caption">
+                        Official dealership identity serving Jalandhar and Punjab for over three
+                        decades.
+                      </p>
+                    </div>
+                  </button>
+                </div>
+              </div>
+            </section>
+          </div>
+        </div>
+
+        <!-- =================================================================
+             11 · CONTACT & LOCATION (#contact)
+             ================================================================= -->
+        <div class="scb-band-white">
+          <div class="scb-section-transition">
+            <section id="contact">
+              <div class="scb-divider">
+                <div class="scb-container scb-divider__inner">
+                  <div class="scb-divider__row">
+                    <div class="scb-divider__clip">
+                      <span class="scb-divider__num tabular-nums">10</span>
+                    </div>
+                    <div class="scb-divider__line" aria-hidden="true">
+                      <span class="scb-divider__line-accent"></span>
+                    </div>
+                    <div class="scb-divider__clip">
+                      <span class="scb-divider__label">Contact &amp; Location</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="scb-container scb-sec-body">
+                <div class="scb-max-w-2xl scb-mb-40">
+                  <h2 class="scb-h2 text-balance scb-mb-16">
+                    Let’s Find <em>Your Next Car.</em>
+                  </h2>
+                  <p class="scb-lead">
+                    Visit our showroom on Grand Trunk Road in Jalandhar or reach our team directly
+                    by phone or WhatsApp seven days a week.
+                  </p>
+                </div>
+
+                <div class="scb-split-12">
+                  <!-- Showroom Contact Info -->
+                  <div class="scb-col-5">
+                    <div class="scb-contact-info-card">
+                      <div>
+                        <h3 class="scb-contact-brand">Singh Car Bazar</h3>
+                        <p class="scb-kicker-crimson">Established 1993 · Jalandhar</p>
+                      </div>
+
+                      <div class="scb-contact-list">
+                        <div class="scb-contact-item">
+                          <svg class="scb-text-crimson" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" /><circle cx="12" cy="10" r="3" /></svg>
+                          <div class="scb-contact-item__text">
+                            <div>10, Grand Trunk Road,</div>
+                            <div>Near Desh Bhagat Hall,</div>
+                            <div>BMC Chowk, Civil Line,</div>
+                            <div>Jalandhar, Punjab 144001, India</div>
+                          </div>
+                        </div>
+
+                        <div class="scb-contact-item">
+                          <svg class="scb-text-blue" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" /></svg>
+                          <div>
+                            <span class="scb-contact-item__label">Phone &amp; WhatsApp</span>
+                            <a href="tel:+918303100001" class="scb-contact-item__phone tabular-nums">
+                              +91 8303100001
+                            </a>
+                          </div>
+                        </div>
+
+                        <div class="scb-contact-item">
+                          <svg class="scb-text-crimson" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10" /><polyline points="12 6 12 12 16 14" /></svg>
+                          <div>
+                            <span class="scb-contact-item__label">Opening Hours</span>
+                            <p class="scb-contact-item__text">Monday – Sunday · 9:30 AM – 8:00 PM</p>
+                          </div>
+                        </div>
+
+                        <div class="scb-contact-item">
+                          <svg class="scb-text-blue" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="20" x="2" y="2" rx="5" ry="5" /><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" /><line x1="17.5" x2="17.51" y1="6.5" y2="6.5" /></svg>
+                          <div>
+                            <span class="scb-contact-item__label">Instagram</span>
+                            <a
+                              href="https://www.instagram.com/singh_car_bazar_official/"
+                              target="_blank"
+                              rel="noopener noreferrer"
+                              class="scb-contact-item__link"
+                            >
+                              @singh_car_bazar_official
+                            </a>
+                          </div>
+                        </div>
+                      </div>
+
+                      <div class="scb-contact-actions">
+                        <a href="tel:+918303100001" class="scb-btn scb-btn-royal">
+                          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" /></svg>
+                          <span>Call Now</span>
+                        </a>
+                        <a
+                          href="https://wa.me/918303100001?text=Hello%20Singh%20Car%20Bazar%2C%20I%20would%20like%20to%20connect%20with%20your%20team%20regarding%20pre-owned%20cars."
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          class="scb-btn scb-btn-emerald"
+                        >
+                          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" /></svg>
+                          <span>WhatsApp</span>
+                        </a>
+                        <a
+                          href="https://maps.app.goo.gl/awfLmUhx4Dn5RKWb6"
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          class="scb-btn scb-btn-amber scb-contact-actions__full"
+                        >
+                          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="3 11 22 2 13 21 11 13 3 11" /></svg>
+                          <span>Get Directions on Google Maps</span>
+                        </a>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- Enquiry Form + Google Maps -->
+                  <div class="scb-col-7">
+                    <div class="scb-form-card scb-form-card--crimson">
+                      <h3 class="scb-contact-form__title">Send an Enquiry</h3>
+                      <p class="scb-contact-form__sub">
+                        Fill in your details to prepare a direct WhatsApp conversation with our
+                        showroom team.
+                      </p>
+
+                      <form id="contact-enquiry-form" class="scb-form" novalidate>
+                        <div class="scb-form-row-2">
+                          <div>
+                            <label for="contact-name" class="scb-label">
+                              Your Name <span>*</span>
+                            </label>
+                            <input
+                              id="contact-name"
+                              name="name"
+                              type="text"
+                              placeholder="Full name"
+                              class="scb-input"
+                            />
+                            <p class="scb-error-msg" data-error-for="name"></p>
+                          </div>
+
+                          <div>
+                            <label for="contact-phone" class="scb-label">
+                              Phone Number <span>*</span>
+                            </label>
+                            <input
+                              id="contact-phone"
+                              name="phone"
+                              type="tel"
+                              placeholder="+91 98XXXXXXXX"
+                              class="scb-input tabular-nums"
+                            />
+                            <p class="scb-error-msg" data-error-for="phone"></p>
+                          </div>
+                        </div>
+
+                        <div>
+                          <label for="contact-interest" class="scb-label">How Can We Assist?</label>
+                          <select id="contact-interest" name="interest" class="scb-input">
+                            <option value="Buying a Pre-Owned Car">Buying a Pre-Owned Car</option>
+                            <option value="Scheduling a Test Drive / Showroom Visit">
+                              Scheduling a Test Drive / Showroom Visit
+                            </option>
+                            <option value="Car Exchange Assistance">Car Exchange Assistance</option>
+                            <option value="Financing or Warranty Enquiry">
+                              Financing or Warranty Enquiry
+                            </option>
+                            <option value="Selling My Car">Selling My Car</option>
+                            <option value="General Showroom Enquiry">General Showroom Enquiry</option>
+                          </select>
+                        </div>
+
+                        <div>
+                          <label for="contact-message" class="scb-label">
+                            Message <span>*</span>
+                          </label>
+                          <textarea
+                            id="contact-message"
+                            name="message"
+                            rows="3"
+                            placeholder="Share the vehicle you are looking for or your preferred visiting time..."
+                            class="scb-textarea"
+                          ></textarea>
+                          <p class="scb-error-msg" data-error-for="message"></p>
+                        </div>
+
+                        <div class="scb-form__submit-row">
+                          <button type="submit" class="scb-btn scb-btn-crimson scb-btn-icon-tr">
+                            <span>Prepare Enquiry</span>
+                            <svg class="scb-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10" /><path d="M7 17 17 7" /></svg>
+                          </button>
+                        </div>
+                      </form>
+
+                      <div id="contact-handoff" class="scb-handoff" role="status" hidden>
+                        <div class="scb-handoff__top">
+                          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10" /><path d="m9 12 2 2 4-4" /></svg>
+                          <p class="scb-handoff__text">
+                            Ready to send via WhatsApp. Click the button to launch your pre-filled
+                            message.
+                          </p>
+                        </div>
+                        <div class="scb-handoff__actions">
+                          <a
+                            id="contact-handoff-link"
+                            href="https://wa.me/918303100001"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="scb-btn scb-btn-emerald"
+                          >
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" /></svg>
+                            <span>Open WhatsApp</span>
+                          </a>
+                        </div>
+                      </div>
+                    </div>
+
+                    <div class="scb-map-wrap">
+                      <iframe
+                        title="Singh Car Bazar Jalandhar Location Map"
+                        src="https://www.google.com/maps?q=Singh+Car+Bazar,+10,+Grand+Trunk+Road,+Near+Desh+Bhagat+Hall,+BMC+Chowk,+Civil+Line,+Jalandhar,+Punjab+144001&output=embed"
+                        loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade"
+                        class="scb-map-iframe"
+                      ></iframe>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </section>
+          </div>
+        </div>
+      </main>
+
+      <!-- ===================================================================
+           FOOTER
+           =================================================================== -->
+      <footer class="scb-footer">
+        <div class="scb-footer__stripe" aria-hidden="true"></div>
+
+        <div class="scb-container">
+          <div class="scb-footer__grid">
+            <div class="scb-footer__c4">
+              <a href="#home" class="scb-brand">
+                <span class="scb-brand__logo-wrap">
+                  <img
+                    src="./assets/images/logo.jpg"
+                    alt="Singh Car Bazar logo"
+                    loading="lazy"
+                    class="scb-brand__logo"
+                  />
+                </span>
+                <span>
+                  <span class="scb-brand__name">Singh Car <span>Bazar</span></span>
+                  <span class="scb-brand__sub">Established 1993</span>
+                </span>
+              </a>
+
+              <p class="scb-footer__tagline">A Legacy of Trust. A Standard of Excellence.</p>
+
+              <p class="scb-footer__desc">
+                An established 2nd hand car dealership in Jalandhar offering curated vehicles,
+                exchange, financing, and documentation support since 1993.
+              </p>
+            </div>
+
+            <div class="scb-footer__c2">
+              <h3 class="scb-footer__heading scb-text-crimson">Navigation</h3>
+              <ul class="scb-footer__list">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#featured">Our Collection</a></li>
+                <li><a href="#inventory">Vehicle Inventory</a></li>
+                <li><a href="#testimonials">Happy Customers</a></li>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#services">Our Services</a></li>
+                <li><a href="#sell-your-car">Sell Your Car</a></li>
+                <li><a href="#contact">Contact</a></li>
+              </ul>
+            </div>
+
+            <div class="scb-footer__c3">
+              <h3 class="scb-footer__heading scb-text-blue">Services</h3>
+              <ul class="scb-footer__list">
+                <li><a href="#services">Buy a Pre-Owned Car</a></li>
+                <li><a href="#services">Sell Your Car</a></li>
+                <li><a href="#services">Exchange Your Vehicle</a></li>
+                <li><a href="#services">Financing Assistance</a></li>
+                <li><a href="#services">Warranty Assistance</a></li>
+                <li><a href="#services">Documentation &amp; Transfer Assistance</a></li>
+              </ul>
+            </div>
+
+            <div class="scb-footer__c3">
+              <h3 class="scb-footer__heading scb-text-crimson">Showroom &amp; Contact</h3>
+
+              <div class="scb-footer__addr">
+                <div>10, Grand Trunk Road,</div>
+                <div>Near Desh Bhagat Hall,</div>
+                <div>BMC Chowk, Civil Line,</div>
+                <div>Jalandhar, Punjab 144001, India</div>
+              </div>
+
+              <div class="scb-footer__phone-wrap">
+                <a href="tel:+918303100001" class="scb-contact-item__phone tabular-nums">
+                  +91 8303100001
+                </a>
+                <p class="scb-footer__hours">Monday – Sunday · 9:30 AM – 8:00 PM</p>
+              </div>
+
+              <div class="scb-footer__socials">
+                <a
+                  href="https://www.instagram.com/singh_car_bazar_official/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="scb-btn scb-btn-crimson"
+                >
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="20" x="2" y="2" rx="5" ry="5" /><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" /><line x1="17.5" x2="17.51" y1="6.5" y2="6.5" /></svg>
+                  <span>Instagram</span>
+                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10" /><path d="M7 17 17 7" /></svg>
+                </a>
+
+                <a
+                  href="https://maps.app.goo.gl/awfLmUhx4Dn5RKWb6"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="scb-btn scb-btn-royal"
+                >
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" /><circle cx="12" cy="10" r="3" /></svg>
+                  <span>Maps</span>
+                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10" /><path d="M7 17 17 7" /></svg>
+                </a>
+
+                <a
+                  href="https://wa.me/918303100001?text=Hello%20Singh%20Car%20Bazar%2C%20I%20am%20visiting%20your%20website%20and%20would%20like%20to%20enquire%20about%20your%20vehicles."
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="scb-btn scb-btn-emerald"
+                >
+                  <span>WhatsApp</span>
+                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10" /><path d="M7 17 17 7" /></svg>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="scb-footer__bottom">
+            <p>© 2026 Singh Car Bazar. All Rights Reserved.</p>
+            <p>Jalandhar, Punjab · Serving Drivers Since 1993</p>
+          </div>
+        </div>
+      </footer>
+
+      <!-- ===================================================================
+           FLOATING QUICK-CONTACT DOCK
+           =================================================================== -->
+      <div class="scb-fab-dock">
+        <a
+          href="tel:+918303100001"
+          aria-label="Call Singh Car Bazar"
+          title="Call +91 8303100001"
+          class="scb-btn scb-btn-crimson scb-fab-btn"
+        >
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" /></svg>
+        </a>
+
+        <div class="scb-fab-wa-wrap">
+          <span class="scb-fab-wa-pulse scb-pulse-ring" aria-hidden="true"></span>
+          <a
+            href="https://wa.me/918303100001?text=Hello%20Singh%20Car%20Bazar%2C%20I%20would%20like%20to%20enquire%20about%20your%20pre-owned%20cars%20in%20Jalandhar."
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Chat with Singh Car Bazar on WhatsApp"
+            title="WhatsApp Singh Car Bazar"
+            class="scb-btn scb-btn-emerald scb-fab-btn"
+          >
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" /></svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- ===================================================================
+           VEHICLE DETAIL MODAL (Populated by js/inventory.js)
+           =================================================================== -->
+      <div
+        id="vehicle-detail-modal"
+        class="scb-modal-backdrop"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="vehicle-detail-title"
+        aria-hidden="true"
+      >
+        <div class="scb-vehicle-modal">
+          <div class="scb-vehicle-modal__topbar">
+            <div class="scb-vm-meta">
+              <span id="vm-brand" class="scb-vm-brand">Toyota</span>
+              <span class="scb-vm-sep" aria-hidden="true">·</span>
+              <span class="scb-vm-sub">Showroom Specification</span>
+              <span id="vm-sold-tag" class="scb-vm-sold-tag" hidden>Sold</span>
+            </div>
+            <button
+              type="button"
+              id="vm-close-btn"
+              class="scb-vm-close"
+              aria-label="Close vehicle details"
+            >
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18" /><path d="m6 6 12 12" /></svg>
+            </button>
+          </div>
+
+          <div class="scb-vehicle-modal__grid">
+            <div class="scb-vehicle-modal__left">
+              <div>
+                <div class="scb-vm-main-wrap">
+                  <img id="vm-main-img" src="./assets/images/featured-fortuner.jpg" alt="" />
+                  <div id="vm-sold-overlay" class="scb-sold-overlay" hidden>
+                    <span class="scb-sold-badge">SOLD</span>
+                  </div>
+                  <button
+                    type="button"
+                    id="vm-prev-img"
+                    class="scb-modal-gallery-arrow scb-modal-gallery-arrow--prev"
+                    aria-label="Previous photograph"
+                    hidden
+                  >
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6" /></svg>
+                  </button>
+                  <button
+                    type="button"
+                    id="vm-next-img"
+                    class="scb-modal-gallery-arrow scb-modal-gallery-arrow--next"
+                    aria-label="Next photograph"
+                    hidden
+                  >
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6" /></svg>
+                  </button>
+                </div>
+
+                <div id="vm-thumbs" class="scb-modal-thumbs" hidden></div>
+              </div>
+
+              <div class="scb-vm-overview">
+                <p class="scb-vm-overview__k">Showroom Overview</p>
+                <p id="vm-overview" class="scb-vm-overview__v"></p>
+              </div>
+            </div>
+
+            <div class="scb-vehicle-modal__right">
+              <div>
+                <h2 id="vehicle-detail-title" class="scb-vm-title">Vehicle Title</h2>
+                <div class="scb-vm-price-row">
+                  <div>
+                    <span id="vm-price-label" class="scb-vm-price-k">Reference Price</span>
+                    <span id="vm-price" class="scb-vm-price-v tabular-nums">₹ 0</span>
+                  </div>
+                  <span id="vm-drivetrain" class="scb-vm-drivetrain">Diesel · Automatic</span>
+                </div>
+
+                <dl id="vm-specs" class="scb-modal-specs"></dl>
+
+                <p class="scb-vm-hl-title">Highlights</p>
+                <ul id="vm-highlights" class="scb-modal-highlights"></ul>
+              </div>
+
+              <div id="vm-actions" class="scb-vm-actions"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ===================================================================
+           UNIFIED PHOTO LIGHTBOX (Happy Customers & Visual Showcase Gallery)
+           =================================================================== -->
+      <div
+        id="scb-lightbox"
+        class="scb-lightbox"
+        role="dialog"
+        aria-modal="true"
+        aria-label="Photo lightbox viewer"
+        aria-hidden="true"
+      >
+        <div class="scb-lightbox__top">
+          <span id="scb-lightbox-counter" class="scb-lightbox__counter tabular-nums">
+            Happy Customers · 01 / 06
+          </span>
+          <button
+            type="button"
+            id="scb-lightbox-close"
+            class="scb-btn scb-btn-outline-light scb-lightbox__close"
+            aria-label="Close photo viewer"
+          >
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18" /><path d="m6 6 12 12" /></svg>
+          </button>
+        </div>
+
+        <div class="scb-lightbox__stage">
+          <button
+            type="button"
+            id="scb-lightbox-prev"
+            class="scb-btn scb-btn-royal scb-lightbox__nav scb-lightbox__nav--prev"
+            aria-label="Previous photo"
+          >
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6" /></svg>
+          </button>
+
+          <img id="scb-lightbox-img" src="./assets/images/luxury-showroom.jpg" alt="" class="scb-lightbox__img" />
+
+          <button
+            type="button"
+            id="scb-lightbox-next"
+            class="scb-btn scb-btn-royal scb-lightbox__nav scb-lightbox__nav--next"
+            aria-label="Next photo"
+          >
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6" /></svg>
+          </button>
+        </div>
+
+        <div class="scb-lightbox__caption">
+          <h3 id="scb-lightbox-title">Photo Title</h3>
+          <p id="scb-lightbox-caption">Photo caption</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Pure Vanilla JavaScript — Zero Framework Runtime -->
+    <script defer src="./js/data.js"></script>
+    <script defer src="./js/animations.js"></script>
+    <script defer src="./js/inventory.js"></script>
+    <script defer src="./js/lightboxes.js"></script>
+    <script defer src="./js/forms.js"></script>
+    <script defer src="./js/main.js"></script>
   </body>
 </html>
