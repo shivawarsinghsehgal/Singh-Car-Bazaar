@@ -52,7 +52,7 @@
       ownership: '1st Owner',
       colour: 'Pearl White',
       status: 'available',
-      images: ['./assets/images/featured-fortuner.jpg', './assets/images/showroom-suv.jpg'],
+      images: ['./assets/images/featured-fortuner.jpg'],
       description:
         'Contact our showroom on Grand Trunk Road or message us on WhatsApp for today’s confirmed available Toyota Fortuner vehicles, verified history, and pricing.',
       highlights: [
